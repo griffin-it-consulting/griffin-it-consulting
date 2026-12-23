@@ -15,6 +15,37 @@ I'm **Emanuel González Michea**, a consultant at Griffin IT Consulting in Chile
 
 You get **a written recommendation** comparing options, monthly cost estimates and security risks, with criteria for releasing or rolling back the change.
 
+
+## Overview
+
+**Griffin IT Consulting** is a boutique cloud architecture and security consultancy based in Chile, advising engineering and finance teams on AWS change decisions. We deliver written, evidence-based recommendations - comparing options, estimating monthly cost impact, and quantifying security risk - with explicit acceptance criteria for release or rollback.
+
+### What we do
+
+- **AWS Solutions Architecture** - secure, scalable, cost-aware cloud designs aligned with the AWS Well-Architected Framework.
+- **Cloud Security & CSPM** - IAM, Zero Trust, network boundaries, audit controls and continuous posture management.
+- **DevSecOps & Delivery** - local validation, reusable CI/CD pipelines, supply-chain security (SBOMs, Sigstore, Scorecard).
+- **Container & Serverless Platforms** - ECS/EKS Fargate, private networking, scaling and tenant isolation.
+- **FinOps** - cost estimation, right-sizing and Terraform changes reviewed before deployment.
+- **AI Business Automation** - human-in-the-loop automation with decision history and auditability.
+
+### Engagement model
+
+1. **Discovery** - you share the change, the decision needed and the target date.
+2. **Scope & proposal** - we reply with scope, deliverables and timeline.
+3. **Written review** - options, cost estimates, security risks, acceptance criteria.
+4. **Pilot & validation** - staged rollout with measurable success signals.
+5. **Release or rollback** - explicit go/no-go recommendation.
+
+### Trust & credentials
+
+- AWS Certified Developer - Associate / CompTIA Security+ ce
+- Higher Technical Degree in Cloud Administration (IPP, Chile) - graduated with distinction
+- 14 Linux Foundation course completions / 7 Cisco Networking Academy badges / 5 AWS Educate badges
+
+> **Griffin** - clarity before commitment.
+
+
 ## An architecture decision in practice
 
 > **Should you pay for extra capacity around the clock if traffic peaks for only four hours a day?**
