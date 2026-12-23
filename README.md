@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://emanuelgm1998-byte.github.io/"><strong>Griffin AWS</strong></a> &nbsp; · &nbsp;
-  <a href="https://emanuelgm1998-byte.github.io/assets/reports/review-en.html">Sample review</a> &nbsp; · &nbsp;
+  <a href="https://griffin-it-consulting.github.io/"><strong>Griffin IT Consulting</strong></a> &nbsp; · &nbsp;
+  <a href="https://griffin-it-consulting.github.io/assets/reports/review-en.html">Sample review</a> &nbsp; · &nbsp;
   <a href="mailto:emanuelgm1998@gmail.com">Request a review</a> &nbsp; · &nbsp;
   <a href="README.es.md">Español</a>
 </p>
 
 # Independent AWS architecture reviews
 
-I'm **Emanuel González Michea**, a consultant at Griffin AWS in Chile. I help engineering and finance teams decide whether to approve an AWS change, run a pilot or reconsider the design.
+I'm **Emanuel González Michea**, a consultant at Griffin IT Consulting in Chile. I help engineering and finance teams decide whether to approve an AWS change, run a pilot or reconsider the design.
 
 You get **a written recommendation** comparing options, monthly cost estimates and security risks, with criteria for releasing or rolling back the change.
 
@@ -21,33 +21,33 @@ You get **a written recommendation** comparing options, monthly cost estimates a
 >
 > In this illustrative Amazon ECS example, a third task costs **USD 6 extra per month** during peak hours or **USD 36 extra** if it runs continuously. I'd test the scheduled option in staging and check latency and errors before approving a pilot.
 
-[Review the assumptions and acceptance criteria](https://emanuelgm1998-byte.github.io/assets/reports/review-en.html) · [One-page PDF](https://emanuelgm1998-byte.github.io/assets/reports/review-en.pdf)
+[Review the assumptions and acceptance criteria](https://griffin-it-consulting.github.io/assets/reports/review-en.html) · [One-page PDF](https://griffin-it-consulting.github.io/assets/reports/review-en.pdf)
 
 ## AWS Architecture Series
 
-[Compare scope and validation status](SOLUTIONS.md) · [Explore diagrams and demos](https://emanuelgm1998-byte.github.io/#portafolio)
+[Compare scope and validation status](SOLUTIONS.md) · [Explore diagrams and demos](https://griffin-it-consulting.github.io/#portafolio)
 
 | Project | What you can evaluate |
 | --- | --- |
-| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Terraform network boundaries, IAM permissions and audit controls for one AWS Region. |
-| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Local validation and reusable GitHub Actions workflows for software delivery. |
-| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | Service definitions, private networking and scaling for Amazon ECS Fargate. |
-| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Reference diagrams and contracts for isolating tenant data and processing background jobs. |
-| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | A custom dashboard for prioritizing sample findings and simulating responses locally. |
-| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Estimated costs and proposed Terraform changes you can inspect before deployment. |
-| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation) | A local Sales Kit v0.2 simulation with template replies, human approval and a decision history. |
+| [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation) | Terraform network boundaries, IAM permissions and audit controls for one AWS Region. |
+| [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform) | Local validation and reusable GitHub Actions workflows for software delivery. |
+| [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform) | Service definitions, private networking and scaling for Amazon ECS Fargate. |
+| [Serverless SaaS Architecture](https://github.com/griffin-it-consulting/aws-serverless-saas-platform) | Reference diagrams and contracts for isolating tenant data and processing background jobs. |
+| [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform) | A custom dashboard for prioritizing sample findings and simulating responses locally. |
+| [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops) | Estimated costs and proposed Terraform changes you can inspect before deployment. |
+| [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation) | A local Sales Kit v0.2 simulation with template replies, human approval and a decision history. |
 
-[All 9 public repositories](https://emanuelgm1998-byte.github.io/#repositories) · [Website source](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io) · [Profile repository](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte)
+[All 9 public repositories](https://griffin-it-consulting.github.io/#repositories) · [Website source](https://github.com/griffin-it-consulting/griffin-it-consulting.github.io) · [Profile repository](https://github.com/griffin-it-consulting/griffin-it-consulting)
 
 ## Certifications
 
 <p align="center">
   <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543" title="Verify AWS Certified Developer – Associate on Credly">
-    <img src="assets/certifications/aws-developer-associate.png" alt="AWS Certified Developer – Associate official badge" height="100">
+    <img src="assets/certifications/aws-developer-associate.svg" alt="AWS Certified Developer – Associate official badge" height="100">
   </a>
   &nbsp;&nbsp;
   <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce" title="Verify CompTIA Security+ ce on Credly">
-    <img src="assets/certifications/comptia-security-plus.png" alt="CompTIA Security+ ce official badge" height="100">
+    <img src="assets/certifications/comptia-security-plus.svg" alt="CompTIA Security+ ce official badge" height="100">
   </a>
 </p>
 
@@ -125,7 +125,7 @@ Graduated with distinction · January 7, 2026
 
 Email **[emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)** with the change you're considering, the decision you need to make and your target date. I'll reply with a proposed scope and deliverables.
 
-[Prepare a project brief](PROJECT-BRIEF.md) · [See how the review works](https://emanuelgm1998-byte.github.io/#approach)
+[Prepare a project brief](PROJECT-BRIEF.md) · [See how the review works](https://griffin-it-consulting.github.io/#approach)
 
 ---
 

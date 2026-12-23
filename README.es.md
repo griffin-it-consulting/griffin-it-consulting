@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://emanuelgm1998-byte.github.io/?lang=es"><strong>Griffin AWS</strong></a> &nbsp; · &nbsp;
-  <a href="https://emanuelgm1998-byte.github.io/assets/reports/review-es.html">Informe de ejemplo</a> &nbsp; · &nbsp;
+  <a href="https://griffin-it-consulting.github.io/?lang=es"><strong>Griffin IT Consulting</strong></a> &nbsp; · &nbsp;
+  <a href="https://griffin-it-consulting.github.io/assets/reports/review-es.html">Informe de ejemplo</a> &nbsp; · &nbsp;
   <a href="mailto:emanuelgm1998@gmail.com">Solicitar una revisión</a> &nbsp; · &nbsp;
   <a href="README.md">English</a>
 </p>
 
 # Revisión independiente de arquitectura AWS
 
-Soy **Emanuel González Michea**, consultor de Griffin AWS en Chile. Ayudo a equipos de ingeniería y finanzas a decidir si conviene aprobar un cambio en AWS, realizar un piloto o replantear el diseño.
+Soy **Emanuel González Michea**, consultor de Griffin IT Consulting en Chile. Ayudo a equipos de ingeniería y finanzas a decidir si conviene aprobar un cambio en AWS, realizar un piloto o replantear el diseño.
 
 Recibes **una recomendación por escrito** con alternativas, costos mensuales estimados, riesgos de seguridad y criterios para desplegar o revertir el cambio.
 
@@ -21,33 +21,33 @@ Recibes **una recomendación por escrito** con alternativas, costos mensuales es
 >
 > En este ejemplo ilustrativo de Amazon ECS, una tercera tarea cuesta **USD 6 adicionales al mes** en horario punta o **USD 36 adicionales** si funciona todo el día. Recomiendo probar la opción programada en preproducción y medir la latencia y los errores antes de autorizar el piloto.
 
-[Ver supuestos y criterios de aceptación](https://emanuelgm1998-byte.github.io/assets/reports/review-es.html) · [PDF de una página](https://emanuelgm1998-byte.github.io/assets/reports/review-es.pdf)
+[Ver supuestos y criterios de aceptación](https://griffin-it-consulting.github.io/assets/reports/review-es.html) · [PDF de una página](https://griffin-it-consulting.github.io/assets/reports/review-es.pdf)
 
 ## Serie de arquitectura AWS
 
-[Comparar alcance y validación](SOLUTIONS.es.md) · [Explorar diagramas y demostraciones](https://emanuelgm1998-byte.github.io/?lang=es#portafolio)
+[Comparar alcance y validación](SOLUTIONS.es.md) · [Explorar diagramas y demostraciones](https://griffin-it-consulting.github.io/?lang=es#portafolio)
 
 | Proyecto | Qué puedes evaluar |
 | --- | --- |
-| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation/blob/main/README.es.md) | Segmentación de red, permisos IAM y auditoría con Terraform en una región de AWS. |
-| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform/blob/main/README.es.md) | Validaciones locales y flujos reutilizables de GitHub Actions para entregar software. |
-| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform/blob/main/README.es.md) | Configuración de servicios, redes privadas y escalado con Amazon ECS Fargate. |
-| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform/blob/main/README.es.md) | Diagramas y contratos de referencia para separar los datos de cada cliente y procesar tareas en segundo plano. |
-| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/blob/main/README.es.md) | Panel propio para priorizar hallazgos de ejemplo y simular respuestas de forma local. |
-| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops/blob/main/README.es.md) | Costos estimados y cambios propuestos en Terraform que puedes revisar antes del despliegue. |
-| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation/blob/main/README.es.md) | Simulación local de ventas con plantillas, aprobación humana e historial de decisiones en Sales Kit v0.2. |
+| [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.es.md) | Segmentación de red, permisos IAM y auditoría con Terraform en una región de AWS. |
+| [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/README.es.md) | Validaciones locales y flujos reutilizables de GitHub Actions para entregar software. |
+| [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md) | Configuración de servicios, redes privadas y escalado con Amazon ECS Fargate. |
+| [Serverless SaaS Architecture](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/README.es.md) | Diagramas y contratos de referencia para separar los datos de cada cliente y procesar tareas en segundo plano. |
+| [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.es.md) | Panel propio para priorizar hallazgos de ejemplo y simular respuestas de forma local. |
+| [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md) | Costos estimados y cambios propuestos en Terraform que puedes revisar antes del despliegue. |
+| [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md) | Simulación local de ventas con plantillas, aprobación humana e historial de decisiones en Sales Kit v0.2. |
 
-[Los 9 repositorios públicos](https://emanuelgm1998-byte.github.io/?lang=es#repositories) · [Código del sitio](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io) · [Repositorio del perfil](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte)
+[Los 9 repositorios públicos](https://griffin-it-consulting.github.io/?lang=es#repositories) · [Código del sitio](https://github.com/griffin-it-consulting/griffin-it-consulting.github.io) · [Repositorio del perfil](https://github.com/griffin-it-consulting/griffin-it-consulting)
 
 ## Certificaciones
 
 <p align="center">
   <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543" title="Verificar AWS Certified Developer – Associate en Credly">
-    <img src="assets/certifications/aws-developer-associate.png" alt="Insignia oficial AWS Certified Developer – Associate" height="100">
+    <img src="assets/certifications/aws-developer-associate.svg" alt="Insignia oficial AWS Certified Developer – Associate" height="100">
   </a>
   &nbsp;&nbsp;
   <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce" title="Verificar CompTIA Security+ ce en Credly">
-    <img src="assets/certifications/comptia-security-plus.png" alt="Insignia oficial CompTIA Security+ ce" height="100">
+    <img src="assets/certifications/comptia-security-plus.svg" alt="Insignia oficial CompTIA Security+ ce" height="100">
   </a>
 </p>
 
@@ -125,7 +125,7 @@ Titulado con distinción · 7 de enero de 2026
 
 Escríbeme a **[emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)**. Cuéntame qué cambio estás evaluando, qué necesitas decidir y para cuándo. Te responderé con una propuesta de alcance y los entregables.
 
-[Preparar la consulta](PROJECT-BRIEF.es.md) · [Conocer el método de trabajo](https://emanuelgm1998-byte.github.io/?lang=es#approach)
+[Preparar la consulta](PROJECT-BRIEF.es.md) · [Conocer el método de trabajo](https://griffin-it-consulting.github.io/?lang=es#approach)
 
 ---
 
