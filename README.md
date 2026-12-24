@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="assets/griffin-banner.png" alt="Griffin IT Consulting — Independent AWS architecture reviews" width="100%">
 </p>
 
