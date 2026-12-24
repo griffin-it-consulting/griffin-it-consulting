@@ -53,6 +53,13 @@ Consulta una comparación de opciones de capacidad en Amazon ECS con cifras ilus
 
 **Técnico de Nivel Superior en Administración en la Nube** · Instituto Profesional Providencia, Chile. Titulado con distinción.
 
+<p>
+  <img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-cna-accreditation.png" alt="CNA Chile — Acreditado Nivel Avanzado, hasta diciembre de 2029" height="60" align="middle">
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-great-place-to-work-2025-2026.png" alt="Great Place to Work Chile — septiembre 2025 a septiembre 2026" height="60" align="middle">
+</p>
+
+
 ## Contacto
 
 [Correo](mailto:emanuelgm1998@gmail.com) · [LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/) · [Preparar consulta](PROJECT-BRIEF.es.md)
