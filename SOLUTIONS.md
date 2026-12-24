@@ -6,13 +6,13 @@ Choose by the problem you need to solve. An architecture defines what to build; 
 
 | Your priority | Start here | What you can evaluate today |
 | --- | --- | --- |
-| Establish network, identity and audit foundations | [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Regional Terraform foundation, profiles and local validation; open security findings and live acceptance remain. |
-| Standardize software checks and releases | [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Configuration-driven CLI, local checks and reusable workflows; GitHub Actions execution and signing need acceptance. |
-| Run your containerized application on AWS | [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | ECS Fargate infrastructure source and service configuration; application onboarding and live deployment require validation. |
-| Define a tenant-aware serverless product | [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Architecture, diagrams and contracts; the application and Terraform resources are not implemented. |
-| Review security findings and response decisions | [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Local findings, coverage and remediation simulation; live operations and scanner completion remain. |
-| Assess the cost case for a Terraform change | [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Local analysis, supplied cost assumptions and isolated HCL proposals; complete catalogs and cloud integrations remain. |
-| Evaluate a consent-aware sales workflow | [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation) | Published v0.2 Sales Kit preview with human review and simulated delivery; broader kits are not part of that release. |
+| Establish network, identity and audit foundations | [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation) | Regional Terraform foundation, profiles and local validation; open security findings and live acceptance remain. |
+| Standardize software checks and releases | [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform) | Configuration-driven CLI, local checks and reusable workflows; GitHub Actions execution and signing need acceptance. |
+| Run your containerized application on AWS | [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform) | ECS Fargate infrastructure source and service configuration; application onboarding and live deployment require validation. |
+| Define a tenant-aware serverless product | [Serverless SaaS Architecture](https://github.com/griffin-it-consulting/aws-serverless-saas-platform) | Architecture, diagrams and contracts; the application and Terraform resources are not implemented. |
+| Review security findings and response decisions | [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform) | Local findings, coverage and remediation simulation; live operations and scanner completion remain. |
+| Assess the cost case for a Terraform change | [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops) | Local analysis, supplied cost assumptions and isolated HCL proposals; complete catalogs and cloud integrations remain. |
+| Evaluate a consent-aware sales workflow | [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation) | Published v0.2 Sales Kit preview with human review and simulated delivery; broader kits are not part of that release. |
 
 ## A practical evaluation path
 

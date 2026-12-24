@@ -1,19 +1,49 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Emanuel González — Arquitectura de Soluciones AWS, Seguridad Cloud y DevSecOps" width="100%">
+  <img src="assets/banner.png" alt="Griffin IT Consulting — Revisión independiente de arquitectura AWS" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://griffin-it-consulting.github.io/?lang=es"><strong>Griffin IT Consulting</strong></a> &nbsp; · &nbsp;
-  <a href="https://griffin-it-consulting.github.io/assets/reports/review-es.html">Informe de ejemplo</a> &nbsp; · &nbsp;
-  <a href="mailto:emanuelgm1998@gmail.com">Solicitar una revisión</a> &nbsp; · &nbsp;
+  <a href="https://griffin-it-consulting.github.io/?lang=es"><strong>Griffin IT Consulting</strong></a> &nbsp;·&nbsp;
+  <a href="#serie-de-arquitectura-aws">Serie de Arquitectura</a> &nbsp;·&nbsp;
+  <a href="SOLUTIONS.es.md">Elegir una solución</a> &nbsp;·&nbsp;
+  <a href="https://griffin-it-consulting.github.io/assets/reports/review-es.html">Informe de ejemplo</a> &nbsp;·&nbsp;
+  <a href="mailto:emanuelgm1998@gmail.com">Solicitar una revisión</a> &nbsp;·&nbsp;
   <a href="README.md">English</a>
 </p>
 
 # Revisión independiente de arquitectura AWS
 
-Soy **Emanuel González Michea**, consultor de Griffin IT Consulting en Chile. Ayudo a equipos de ingeniería y finanzas a decidir si conviene aprobar un cambio en AWS, realizar un piloto o replantear el diseño.
+**Griffin IT Consulting** es una consultora boutique de arquitectura y seguridad cloud con base en Chile. Ayudamos a equipos de ingeniería y finanzas a decidir si conviene aprobar un cambio en AWS, realizar un piloto o replantear el diseño.
 
-Recibes **una recomendación por escrito** con alternativas, costos mensuales estimados, riesgos de seguridad y criterios para desplegar o revertir el cambio.
+Soy **Emanuel González Michea**, fundador y consultor de Griffin IT Consulting. En cada proyecto recibes **una recomendación por escrito** con alternativas, costos mensuales estimados y riesgos de seguridad, junto con criterios explícitos para desplegar o revertir el cambio.
+
+> **Griffin — claridad antes del compromiso.**
+
+## Qué recibes
+
+| Entregable | Qué responde |
+| --- | --- |
+| **Recomendación por escrito** | Qué opción recomendamos y por qué, en un lenguaje que ingeniería y finanzas pueden llevar a la práctica. |
+| **Estimación de costo mensual** | El impacto esperado en el gasto de AWS y los supuestos detrás de cada cifra. |
+| **Revisión de seguridad y riesgo** | IAM, límites de red, controles de auditoría y los riesgos que permanecen. |
+| **Criterios de aceptación** | La evidencia necesaria para autorizar el despliegue, pausar o revertir el cambio. |
+
+## Qué hacemos
+
+- **Arquitectura de Soluciones AWS** — diseños cloud seguros, escalables y conscientes del costo, alineados con el AWS Well-Architected Framework.
+- **Seguridad Cloud y CSPM** — IAM, Zero Trust, límites de red, controles de auditoría y gestión continua de la postura de seguridad.
+- **DevSecOps y entrega** — validación local, pipelines CI/CD reutilizables y seguridad de la cadena de suministro (SBOM, Sigstore, Scorecard).
+- **Plataformas de contenedores y serverless** — ECS/EKS Fargate, redes privadas, escalado y aislamiento entre clientes.
+- **FinOps** — estimación de costos, dimensionamiento correcto y cambios de Terraform revisados antes del despliegue.
+- **Automatización con IA** — automatización con revisión humana, historial de decisiones y trazabilidad.
+
+## Modelo de trabajo
+
+1. **Descubrimiento** — compartes el cambio, la decisión que necesitas tomar y la fecha objetivo.
+2. **Alcance y propuesta** — respondemos con alcance, entregables y plazos.
+3. **Revisión escrita** — alternativas, estimación de costos, riesgos de seguridad y criterios de aceptación.
+4. **Piloto y validación** — despliegue por etapas con señales de éxito medibles.
+5. **Despliegue o reversión** — recomendación explícita de continuar o detener.
 
 ## Una decisión de arquitectura en la práctica
 
@@ -52,6 +82,10 @@ Recibes **una recomendación por escrito** con alternativas, costos mensuales es
 </p>
 
 <p align="center"><a href="https://www.credly.com/users/emanuel-gonzalez.f52e9a04">Verificar certificaciones en Credly</a></p>
+
+- **AWS Certified Developer – Associate** · **CompTIA Security+ ce**
+- **Técnico de Nivel Superior en Administración en la Nube** (IPP, Chile) — titulado con distinción
+- **14** cursos completados en The Linux Foundation · **7** insignias de Cisco Networking Academy · **5** insignias de formación de AWS Educate
 
 <details>
 <summary><strong>Especialidades y herramientas</strong></summary>

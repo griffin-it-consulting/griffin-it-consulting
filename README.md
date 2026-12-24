@@ -1,50 +1,49 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Emanuel González — AWS Solutions Architecture, Cloud Security and DevSecOps" width="100%">
+  <img src="assets/banner.png" alt="Griffin IT Consulting — Independent AWS architecture reviews" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://griffin-it-consulting.github.io/"><strong>Griffin IT Consulting</strong></a> &nbsp; · &nbsp;
-  <a href="https://griffin-it-consulting.github.io/assets/reports/review-en.html">Sample review</a> &nbsp; · &nbsp;
-  <a href="mailto:emanuelgm1998@gmail.com">Request a review</a> &nbsp; · &nbsp;
+  <a href="https://griffin-it-consulting.github.io/"><strong>Griffin IT Consulting</strong></a> &nbsp;·&nbsp;
+  <a href="#aws-architecture-series">Architecture Series</a> &nbsp;·&nbsp;
+  <a href="SOLUTIONS.md">Choose a solution</a> &nbsp;·&nbsp;
+  <a href="https://griffin-it-consulting.github.io/assets/reports/review-en.html">Sample review</a> &nbsp;·&nbsp;
+  <a href="mailto:emanuelgm1998@gmail.com">Request a review</a> &nbsp;·&nbsp;
   <a href="README.es.md">Español</a>
 </p>
 
 # Independent AWS architecture reviews
 
-I'm **Emanuel González Michea**, a consultant at Griffin IT Consulting in Chile. I help engineering and finance teams decide whether to approve an AWS change, run a pilot or reconsider the design.
+**Griffin IT Consulting** is a boutique cloud architecture and security consultancy based in Chile. We help engineering and finance teams decide whether to approve an AWS change, run a pilot or reconsider the design.
 
-You get **a written recommendation** comparing options, monthly cost estimates and security risks, with criteria for releasing or rolling back the change.
+I'm **Emanuel González Michea**, founder and consultant at Griffin IT Consulting. Every engagement gives you **a written recommendation** comparing options, monthly cost estimates and security risks, with explicit criteria for releasing or rolling back the change.
 
+> **Griffin — clarity before commitment.**
 
-## Overview
+## What you get
 
-**Griffin IT Consulting** is a boutique cloud architecture and security consultancy based in Chile, advising engineering and finance teams on AWS change decisions. We deliver written, evidence-based recommendations - comparing options, estimating monthly cost impact, and quantifying security risk - with explicit acceptance criteria for release or rollback.
+| Deliverable | What it answers |
+| --- | --- |
+| **Written recommendation** | Which option we recommend and why, in language engineering and finance can both act on. |
+| **Monthly cost estimate** | The expected AWS cost impact and the assumptions behind each figure. |
+| **Security and risk review** | IAM, network boundaries, audit controls and the risks that remain. |
+| **Acceptance criteria** | The evidence required to release, pause or roll back the change. |
 
-### What we do
+## What we do
 
-- **AWS Solutions Architecture** - secure, scalable, cost-aware cloud designs aligned with the AWS Well-Architected Framework.
-- **Cloud Security & CSPM** - IAM, Zero Trust, network boundaries, audit controls and continuous posture management.
-- **DevSecOps & Delivery** - local validation, reusable CI/CD pipelines, supply-chain security (SBOMs, Sigstore, Scorecard).
-- **Container & Serverless Platforms** - ECS/EKS Fargate, private networking, scaling and tenant isolation.
-- **FinOps** - cost estimation, right-sizing and Terraform changes reviewed before deployment.
-- **AI Business Automation** - human-in-the-loop automation with decision history and auditability.
+- **AWS Solutions Architecture** — secure, scalable, cost-aware cloud designs aligned with the AWS Well-Architected Framework.
+- **Cloud Security & CSPM** — IAM, Zero Trust, network boundaries, audit controls and continuous posture management.
+- **DevSecOps & Delivery** — local validation, reusable CI/CD pipelines, supply-chain security (SBOMs, Sigstore, Scorecard).
+- **Container & Serverless Platforms** — ECS/EKS Fargate, private networking, scaling and tenant isolation.
+- **FinOps** — cost estimation, right-sizing and Terraform changes reviewed before deployment.
+- **AI Business Automation** — human-in-the-loop automation with decision history and auditability.
 
-### Engagement model
+## Engagement model
 
-1. **Discovery** - you share the change, the decision needed and the target date.
-2. **Scope & proposal** - we reply with scope, deliverables and timeline.
-3. **Written review** - options, cost estimates, security risks, acceptance criteria.
-4. **Pilot & validation** - staged rollout with measurable success signals.
-5. **Release or rollback** - explicit go/no-go recommendation.
-
-### Trust & credentials
-
-- AWS Certified Developer - Associate / CompTIA Security+ ce
-- Higher Technical Degree in Cloud Administration (IPP, Chile) - graduated with distinction
-- 14 Linux Foundation course completions / 7 Cisco Networking Academy badges / 5 AWS Educate badges
-
-> **Griffin** - clarity before commitment.
-
+1. **Discovery** — you share the change, the decision needed and the target date.
+2. **Scope & proposal** — we reply with scope, deliverables and timeline.
+3. **Written review** — options, cost estimates, security risks, acceptance criteria.
+4. **Pilot & validation** — staged rollout with measurable success signals.
+5. **Release or rollback** — explicit go/no-go recommendation.
 
 ## An architecture decision in practice
 
@@ -83,6 +82,10 @@ You get **a written recommendation** comparing options, monthly cost estimates a
 </p>
 
 <p align="center"><a href="https://www.credly.com/users/emanuel-gonzalez.f52e9a04">Verify certifications on Credly</a></p>
+
+- **AWS Certified Developer – Associate** · **CompTIA Security+ ce**
+- **Higher Technical Degree in Cloud Administration** (IPP, Chile) — graduated with distinction
+- **14** Linux Foundation course completions · **7** Cisco Networking Academy badges · **5** AWS Educate training badges
 
 <details>
 <summary><strong>Technical expertise and tools</strong></summary>
