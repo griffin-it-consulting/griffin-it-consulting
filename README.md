@@ -44,17 +44,14 @@ Explore a comparison of Amazon ECS capacity options using illustrative figures.
 ## Credentials
 
 <p>
-  <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" alt="AWS Certified Developer – Associate" height="52"></a>
-  &nbsp;
-  <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" alt="CompTIA Security+ ce" height="52"></a>
+  <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" alt="AWS" height="44" width="44" align="middle"> &nbsp; <strong>AWS Certified Developer – Associate</strong></a>
+  <br><br>
+  <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" alt="CompTIA" height="44" width="44" align="middle"> &nbsp; <strong>CompTIA Security+ ce</strong></a>
+  <br><br>
+  <a href="https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/icons/credly.svg" alt="Credly" height="32" width="44" align="middle"> &nbsp; <strong>Additional training · Linux Foundation, Cisco and AWS Educate</strong></a>
 </p>
 
-- [AWS Certified Developer – Associate](https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543)
-- [CompTIA Security+ ce](https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce)
-
 **Higher Technical Degree in Cloud Administration** · Instituto Profesional Providencia, Chile. Graduated with distinction.
-
-Additional training · [Linux Foundation, Cisco and AWS Educate](https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly)
 
 ## Contact
 
