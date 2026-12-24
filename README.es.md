@@ -54,7 +54,7 @@ Consulta una comparación de opciones de capacidad en Amazon ECS con cifras ilus
 **Técnico de Nivel Superior en Administración en la Nube** · Instituto Profesional Providencia, Chile. Titulado con distinción.
 
 <p>
-  <img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-logo.png" alt="Instituto Profesional Providencia" height="54" align="middle">
+  <a href="https://ipp.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-logo.png" alt="Instituto Profesional Providencia" height="54" align="middle"></a>
   &nbsp;
   <a href="https://aws.amazon.com/training/awsacademy/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/aws-academy-dark.png" alt="AWS Academy" height="54" align="middle"></a>
 </p>
