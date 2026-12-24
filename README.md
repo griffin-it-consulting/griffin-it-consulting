@@ -54,6 +54,12 @@ Explore a comparison of Amazon ECS capacity options using illustrative figures.
 **Higher Technical Degree in Cloud Administration** · Instituto Profesional Providencia, Chile. Graduated with distinction.
 
 <p>
+  <img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-logo.png" alt="Instituto Profesional Providencia" height="54" align="middle">
+  &nbsp;
+  <a href="https://aws.amazon.com/training/awsacademy/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/aws-academy-dark.png" alt="AWS Academy" height="54" align="middle"></a>
+</p>
+
+<p>
   <img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-cna-accreditation.png" alt="CNA Chile — Acreditado Nivel Avanzado, hasta diciembre de 2029" height="60" align="middle">
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-great-place-to-work-2025-2026.png" alt="Great Place to Work Chile — septiembre 2025 a septiembre 2026" height="60" align="middle">
