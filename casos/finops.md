@@ -15,6 +15,6 @@ flowchart LR
 ```
 
 ## Resultado
-Demo local con 44 pruebas de Python aprobadas. Falta validarla en una cuenta AWS real. El ahorro depende de cada caso y no está garantizado.
+Demo local con 47 pruebas de Python aprobadas. Falta validarla en una cuenta AWS real. El ahorro depende de cada caso y no está garantizado.
 
 [Ver el código](https://github.com/griffin-it-consulting/aws-intelligent-finops) · [Volver al perfil](../README.md)
