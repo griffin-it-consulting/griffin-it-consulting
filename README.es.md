@@ -56,7 +56,7 @@ Consulta una comparación de opciones de capacidad en Amazon ECS con cifras ilus
 
 
 <p>
-  <a href="https://www.cnachile.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-cna-accreditation.png" alt="CNA Chile — Acreditado Nivel Avanzado, hasta diciembre de 2029" height="60" align="middle"></a>
+  <a href="https://www.cnachile.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/cna-advanced-badge-cropped.png" alt="CNA Chile — Acreditado Nivel Avanzado, hasta diciembre de 2029" height="60" align="middle"></a>
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-great-place-to-work-2025-2026.png" alt="Great Place to Work Chile — septiembre 2025 a septiembre 2026" height="60" align="middle">
 </p>
