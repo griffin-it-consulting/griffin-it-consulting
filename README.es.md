@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Griffin IT Consulting — Revisión independiente de arquitectura AWS" width="100%">
+﻿<p align="center">
+  <img src="assets/griffin-banner.png" alt="Griffin IT Consulting — Revisión independiente de arquitectura AWS" width="100%">
 </p>
 
 <p align="center">
