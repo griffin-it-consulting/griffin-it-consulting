@@ -41,13 +41,20 @@ Consulta una comparación de opciones de capacidad en Amazon ECS con cifras ilus
 
 [Comparar alcance](SOLUTIONS.es.md) · [Explorar el sitio](https://griffin-it-consulting.github.io/?lang=es#portafolio)
 
-## Formación
+## Formación y credenciales
+
+<p>
+  <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" alt="AWS Certified Developer – Associate" height="52"></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" alt="CompTIA Security+ ce" height="52"></a>
+</p>
 
 - [AWS Certified Developer – Associate](https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543)
 - [CompTIA Security+ ce](https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce)
-- Técnico de Nivel Superior en Administración en la Nube, Instituto Profesional Providencia, Chile. Titulado con distinción.
 
-Formación complementaria · [Insignias de Linux Foundation, Cisco y AWS Educate](https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly)
+**Técnico de Nivel Superior en Administración en la Nube** · Instituto Profesional Providencia, Chile. Titulado con distinción.
+
+Formación complementaria · [Linux Foundation, Cisco and AWS Educate](https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly)
 
 ## Contacto
 
