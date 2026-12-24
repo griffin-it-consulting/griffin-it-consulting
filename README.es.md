@@ -11,15 +11,22 @@
   <a href="README.md">English</a>
 </p>
 
+<p align="center">
+  <img src="assets/badges/aws-certified.svg" alt="AWS Certified Developer – Associate" height="30"> &nbsp;
+  <img src="assets/badges/comptia-security-plus.svg" alt="CompTIA Security+ ce" height="30"> &nbsp;
+  <img src="assets/badges/architecture-series.svg" alt="Serie de Arquitectura AWS — 7 proyectos" height="30"> &nbsp;
+  <img src="assets/badges/chile-remote.svg" alt="Chile · Remoto" height="30">
+</p>
+
 # Revisión independiente de arquitectura AWS
 
 **Griffin IT Consulting** es una consultora boutique de arquitectura y seguridad cloud con base en Chile. Ayudamos a equipos de ingeniería y finanzas a decidir si conviene aprobar un cambio en AWS, realizar un piloto o replantear el diseño.
 
-Soy **Emanuel González Michea**, fundador y consultor de Griffin IT Consulting. En cada proyecto recibes **una recomendación por escrito** con alternativas, costos mensuales estimados y riesgos de seguridad, junto con criterios explícitos para desplegar o revertir el cambio.
-
 > **Griffin — claridad antes del compromiso.**
 
-## Qué recibes
+## Resumen
+
+Soy **Emanuel González Michea**, fundador y consultor de Griffin IT Consulting. En cada proyecto recibes **una recomendación por escrito** con alternativas, costos mensuales estimados y riesgos de seguridad, junto con criterios explícitos para desplegar o revertir el cambio.
 
 | Entregable | Qué responde |
 | --- | --- |

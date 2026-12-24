@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="30" viewBox="0 0 204 30" role="img" aria-label="COMPTIA SECURITY+ CE">
+  <rect x=".5" y=".5" width="203" height="29" rx="14.5" fill="#0c1222" stroke="#e4af37" stroke-opacity=".55"/>
+  <g transform="translate(13,8.0)" fill="none" stroke="#e4af37" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"><path d="M7 0.8 12.4 2.8v4.1c0 3-2.3 5.2-5.4 6.3C3.9 12.1 1.6 9.9 1.6 6.9V2.8Z"/><path d="M4.6 7.1 6.3 8.8 9.6 5.4"/></g>
+  <text x="34.0" y="19.5" fill="#ece7d8" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.15">COMPTIA SECURITY+ CE</text>
+</svg>
