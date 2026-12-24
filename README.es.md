@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://griffin-it-consulting.github.io/?lang=es"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/griffin-commercial-fraktur.png" alt="Griffin IT Consulting — Visitar sitio web" width="100%"></a>
+  <a href="https://griffin-it-consulting.github.io/?lang=es"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/griffin-commercial-mixed-type.png" alt="Griffin IT Consulting — Visitar sitio web" width="100%"></a>
 </p>
 
 <p align="center">
