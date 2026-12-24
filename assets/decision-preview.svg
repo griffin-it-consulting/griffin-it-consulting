@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 384" width="1280" height="384" role="img" aria-label="AN ARCHITECTURE DECISION IN PRACTICE">
+  <rect width="1280" height="384" fill="#12182b"/>
+  <path d="M48 38h46" stroke="#e4af37" stroke-width="4"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="72" fill="#efbe54" font-size="14" font-weight="700" letter-spacing="1.6">AN ARCHITECTURE DECISION IN PRACTICE</text>
+    <text x="46" y="118" fill="#f7f5ee" font-size="34" font-weight="700">Should an API add capacity only at peak hours?</text>
+    <text x="48" y="147" fill="#9fb0c7" font-size="14">Illustrative Amazon ECS example. Compute only; excludes traffic, logging, load balancing, taxes and discounts.</text>
+  </g>
+  <g>
+    <rect x="48" y="172" width="376" height="168" rx="14" fill="#0c1222" stroke="#2b374d" stroke-width="1.5"/>
+    <text x="72" y="206" fill="#9fb0c7" font-size="12" font-weight="700" letter-spacing="1.5">BASELINE</text>
+    
+    <text x="72" y="238" fill="#f7f5ee" font-size="18" font-weight="700">Two tasks continuously</text>
+    <text x="72" y="288" fill="#f7f5ee" font-size="40" font-weight="700">USD 72</text>
+    <text x="72" y="314" fill="#c5cedc" font-size="13">/mo</text>
+    <text x="400" y="314" fill="#8fa1b8" font-size="12" text-anchor="end">Current spend</text>
+  </g>
+  <g>
+    <rect x="446" y="172" width="376" height="168" rx="14" fill="#0c1222" stroke="#e4af37" stroke-width="2"/>
+    <text x="470" y="206" fill="#efbe54" font-size="12" font-weight="700" letter-spacing="1.5">RECOMMENDED PILOT</text>
+    <circle cx="792" cy="34" r="5" fill="#e4af37"/>
+    <text x="470" y="238" fill="#f7f5ee" font-size="18" font-weight="700">Third task, 4 hours a day</text>
+    <text x="470" y="288" fill="#efbe54" font-size="40" font-weight="700">+USD 6</text>
+    <text x="470" y="314" fill="#c5cedc" font-size="13">/mo &#183; USD 78 total</text>
+    <text x="798" y="314" fill="#8fa1b8" font-size="12" text-anchor="end">Peak window only</text>
+  </g>
+  <g>
+    <rect x="844" y="172" width="376" height="168" rx="14" fill="#0c1222" stroke="#2b374d" stroke-width="1.5"/>
+    <text x="868" y="206" fill="#9fb0c7" font-size="12" font-weight="700" letter-spacing="1.5">CONTINUOUS</text>
+    
+    <text x="868" y="238" fill="#f7f5ee" font-size="18" font-weight="700">Three tasks continuously</text>
+    <text x="868" y="288" fill="#f7f5ee" font-size="40" font-weight="700">+USD 36</text>
+    <text x="868" y="314" fill="#c5cedc" font-size="13">/mo &#183; USD 108 total</text>
+    <text x="1196" y="314" fill="#8fa1b8" font-size="12" text-anchor="end">Around the clock</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="368" fill="#c5cedc" font-size="13" font-weight="700">Validate in staging &#183; measure latency and errors &#183; approve, pause or roll back</text>
+    <text x="1232" y="368" fill="#efbe54" font-size="13" font-weight="700" text-anchor="end">griffin-it-consulting.github.io</text>
+  </g>
+</svg>

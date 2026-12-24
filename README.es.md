@@ -18,6 +18,10 @@
   <img src="assets/badges/chile-remote.svg" alt="Chile · Remoto" height="30">
 </p>
 
+<p align="center">
+  <a href="mailto:emanuelgm1998@gmail.com?subject=Llamada%20de%2020%20min%20sobre%20AWS&amp;body=Qu%C3%A9%20necesitamos%20decidir%3A%0D%0AFecha%20objetivo%3A%0D%0AHorarios%20preferidos%20(hora%20de%20Chile)%3A"><img src="assets/badges/intro-call.es.svg" alt="Agendar llamada de 20 minutos" height="40"></a>
+</p>
+
 # Revisión independiente de arquitectura AWS
 
 **Griffin IT Consulting** es una consultora boutique de arquitectura y seguridad cloud con base en Chile. Ayudamos a equipos de ingeniería y finanzas a decidir si conviene aprobar un cambio en AWS, realizar un piloto o replantear el diseño.
@@ -57,6 +61,10 @@ Soy **Emanuel González Michea**, fundador y consultor de Griffin IT Consulting.
 > **¿Conviene pagar por capacidad adicional todo el mes si la demanda sube solo cuatro horas al día?**
 >
 > En este ejemplo ilustrativo de Amazon ECS, una tercera tarea cuesta **USD 6 adicionales al mes** en horario punta o **USD 36 adicionales** si funciona todo el día. Recomiendo probar la opción programada en preproducción y medir la latencia y los errores antes de autorizar el piloto.
+
+<p align="center">
+  <img src="assets/decision-preview.es.png" alt="Comparación ilustrativa de costos de Amazon ECS: USD 72 base, USD 6 al mes por una tercera tarea en horario punta o USD 36 al mes de forma continua" width="100%">
+</p>
 
 [Ver supuestos y criterios de aceptación](https://griffin-it-consulting.github.io/assets/reports/review-es.html) · [PDF de una página](https://griffin-it-consulting.github.io/assets/reports/review-es.pdf)
 
@@ -164,7 +172,7 @@ Titulado con distinción · 7 de enero de 2026
 
 ## Hablemos de tu proyecto
 
-Escríbeme a **[emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)**. Cuéntame qué cambio estás evaluando, qué necesitas decidir y para cuándo. Te responderé con una propuesta de alcance y los entregables.
+Escríbeme a **[emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)** o conecta en **[LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/)**. Cuéntame qué cambio estás evaluando, qué necesitas decidir y para cuándo. Te responderé con una propuesta de alcance y los entregables.
 
 [Preparar la consulta](PROJECT-BRIEF.es.md) · [Conocer el método de trabajo](https://griffin-it-consulting.github.io/?lang=es#approach)
 

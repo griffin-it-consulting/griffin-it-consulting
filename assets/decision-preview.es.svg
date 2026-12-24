@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 384" width="1280" height="384" role="img" aria-label="UNA DECISI&#211;N DE ARQUITECTURA EN LA PR&#193;CTICA">
+  <rect width="1280" height="384" fill="#12182b"/>
+  <path d="M48 38h46" stroke="#e4af37" stroke-width="4"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="72" fill="#efbe54" font-size="14" font-weight="700" letter-spacing="1.6">UNA DECISI&#211;N DE ARQUITECTURA EN LA PR&#193;CTICA</text>
+    <text x="46" y="118" fill="#f7f5ee" font-size="34" font-weight="700">&#191;Conviene pagar capacidad extra solo en horario punta?</text>
+    <text x="48" y="147" fill="#9fb0c7" font-size="14">Ejemplo ilustrativo de Amazon ECS. Solo c&#243;mputo; excluye tr&#225;fico, logs, balanceo, impuestos y descuentos.</text>
+  </g>
+  <g>
+    <rect x="48" y="172" width="376" height="168" rx="14" fill="#0c1222" stroke="#2b374d" stroke-width="1.5"/>
+    <text x="72" y="206" fill="#9fb0c7" font-size="12" font-weight="700" letter-spacing="1.5">L&#205;NEA BASE</text>
+    
+    <text x="72" y="238" fill="#f7f5ee" font-size="18" font-weight="700">Dos tareas todo el d&#237;a</text>
+    <text x="72" y="288" fill="#f7f5ee" font-size="40" font-weight="700">USD 72</text>
+    <text x="72" y="314" fill="#c5cedc" font-size="13">/mes</text>
+    <text x="400" y="314" fill="#8fa1b8" font-size="12" text-anchor="end">Gasto actual</text>
+  </g>
+  <g>
+    <rect x="446" y="172" width="376" height="168" rx="14" fill="#0c1222" stroke="#e4af37" stroke-width="2"/>
+    <text x="470" y="206" fill="#efbe54" font-size="12" font-weight="700" letter-spacing="1.5">PILOTO RECOMENDADO</text>
+    <circle cx="792" cy="34" r="5" fill="#e4af37"/>
+    <text x="470" y="238" fill="#f7f5ee" font-size="18" font-weight="700">Tercera tarea, 4 h al d&#237;a</text>
+    <text x="470" y="288" fill="#efbe54" font-size="40" font-weight="700">+USD 6</text>
+    <text x="470" y="314" fill="#c5cedc" font-size="13">/mes &#183; USD 78 total</text>
+    <text x="798" y="314" fill="#8fa1b8" font-size="12" text-anchor="end">Solo en horario punta</text>
+  </g>
+  <g>
+    <rect x="844" y="172" width="376" height="168" rx="14" fill="#0c1222" stroke="#2b374d" stroke-width="1.5"/>
+    <text x="868" y="206" fill="#9fb0c7" font-size="12" font-weight="700" letter-spacing="1.5">CONTINUO</text>
+    
+    <text x="868" y="238" fill="#f7f5ee" font-size="18" font-weight="700">Tres tareas todo el d&#237;a</text>
+    <text x="868" y="288" fill="#f7f5ee" font-size="40" font-weight="700">+USD 36</text>
+    <text x="868" y="314" fill="#c5cedc" font-size="13">/mes &#183; USD 108 total</text>
+    <text x="1196" y="314" fill="#8fa1b8" font-size="12" text-anchor="end">Sin programaci&#243;n</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="368" fill="#c5cedc" font-size="13" font-weight="700">Validar en preproducci&#243;n &#183; medir latencia y errores &#183; aprobar, pausar o revertir</text>
+    <text x="1232" y="368" fill="#efbe54" font-size="13" font-weight="700" text-anchor="end">griffin-it-consulting.github.io</text>
+  </g>
+</svg>

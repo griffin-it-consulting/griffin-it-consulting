@@ -18,6 +18,10 @@
   <img src="assets/badges/chile-remote.svg" alt="Chile · Remote" height="30">
 </p>
 
+<p align="center">
+  <a href="mailto:emanuelgm1998@gmail.com?subject=20-minute%20AWS%20intro&amp;body=What%20we%20want%20to%20decide%3A%0D%0ATarget%20date%3A%0D%0APreferred%20times%20(Chile%20time)%3A"><img src="assets/badges/intro-call.svg" alt="Request a 20-minute intro" height="40"></a>
+</p>
+
 # Independent AWS architecture reviews
 
 **Griffin IT Consulting** is a boutique cloud architecture and security consultancy based in Chile. We help engineering and finance teams decide whether to approve an AWS change, run a pilot or reconsider the design.
@@ -57,6 +61,10 @@ I'm **Emanuel González Michea**, founder and consultant at Griffin IT Consultin
 > **Should you pay for extra capacity around the clock if traffic peaks for only four hours a day?**
 >
 > In this illustrative Amazon ECS example, a third task costs **USD 6 extra per month** during peak hours or **USD 36 extra** if it runs continuously. I'd test the scheduled option in staging and check latency and errors before approving a pilot.
+
+<p align="center">
+  <img src="assets/decision-preview.png" alt="Illustrative Amazon ECS cost comparison: USD 72 baseline, USD 6 per month for a peak-hours third task, or USD 36 per month continuous" width="100%">
+</p>
 
 [Review the assumptions and acceptance criteria](https://griffin-it-consulting.github.io/assets/reports/review-en.html) · [One-page PDF](https://griffin-it-consulting.github.io/assets/reports/review-en.pdf)
 
@@ -164,7 +172,7 @@ Graduated with distinction · January 7, 2026
 
 ## Discuss an AWS change
 
-Email **[emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)** with the change you're considering, the decision you need to make and your target date. I'll reply with a proposed scope and deliverables.
+Email **[emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/)** with the change you're considering, the decision you need to make and your target date. I'll reply with a proposed scope and deliverables.
 
 [Prepare a project brief](PROJECT-BRIEF.md) · [See how the review works](https://griffin-it-consulting.github.io/#approach)
 
