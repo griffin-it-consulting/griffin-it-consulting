@@ -1,25 +1,13 @@
 <p align="center">
-  <img src="assets/griffin-banner-associate.png" alt="Griffin IT Consulting — Independent AWS architecture reviews" width="100%">
+  <img src="assets/griffin-brand-banner.png" alt="Griffin IT Consulting — Independent cloud consulting" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://griffin-it-consulting.github.io/"><strong>Griffin IT Consulting</strong></a> &nbsp;·&nbsp;
-  <a href="#aws-architecture-series">Architecture Series</a> &nbsp;·&nbsp;
-  <a href="SOLUTIONS.md">Choose a solution</a> &nbsp;·&nbsp;
-  <a href="https://griffin-it-consulting.github.io/assets/reports/review-en.html">Sample review</a> &nbsp;·&nbsp;
-  <a href="mailto:emanuelgm1998@gmail.com">Request a review</a> &nbsp;·&nbsp;
+  <a href="https://griffin-it-consulting.github.io/">Website</a> ·
+  <a href="#aws-architecture-series">Portfolio</a> ·
+  <a href="https://griffin-it-consulting.github.io/assets/reports/review-en.html">Sample review</a> ·
+  <a href="mailto:emanuelgm1998@gmail.com">Request a review</a> ·
   <a href="README.es.md">Español</a>
-</p>
-
-<p align="center">
-  <img src="assets/badges/aws-certified.svg" alt="AWS Certified Developer – Associate" height="30"> &nbsp;
-  <img src="assets/badges/comptia-security-plus.svg" alt="CompTIA Security+ ce" height="30"> &nbsp;
-  <img src="assets/badges/architecture-series.svg" alt="AWS Architecture Series — 7 projects" height="30"> &nbsp;
-  <img src="assets/badges/chile-remote.svg" alt="Chile · Remote" height="30">
-</p>
-
-<p align="center">
-  <a href="mailto:emanuelgm1998@gmail.com?subject=20-minute%20AWS%20intro&amp;body=What%20we%20want%20to%20decide%3A%0D%0ATarget%20date%3A%0D%0APreferred%20times%20(Chile%20time)%3A"><img src="assets/badges/intro-call.svg" alt="Request a 20-minute intro" height="40"></a>
 </p>
 
 # Independent AWS architecture reviews
