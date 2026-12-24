@@ -51,7 +51,8 @@ Explore a comparison of Amazon ECS capacity options using illustrative figures.
   <a href="https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/icons/credly.svg" alt="Credly" height="32" width="44" align="middle"> &nbsp; <strong>Additional training · Linux Foundation, Cisco and AWS Educate</strong></a>
 </p>
 
-**Higher Technical Degree in Cloud Administration** · Instituto Profesional Providencia, Chile. Graduated with distinction.
+**Higher Technical Degree in Cloud Administration** ·
+Instituto Profesional Providencia, Chile. Graduated with distinction.
 
 
 
