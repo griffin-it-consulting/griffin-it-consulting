@@ -17,4 +17,4 @@ flowchart LR
 ## Resultado
 Demo local con 21 pruebas aprobadas. Las conexiones con CRM y WhatsApp aún no están hechas.
 
-[Ver el código](https://github.com/griffin-it-consulting/aws-ai-business-automation) · [Volver al perfil](../README.md)
+[Ver el código](https://github.com/griffin-it-consulting/aws-ai-business-automation) · [Volver al perfil](../README.es.md)

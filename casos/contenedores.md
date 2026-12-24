@@ -17,4 +17,4 @@ flowchart LR
 ## Resultado
 Infraestructura probada localmente: 13 pruebas Python y 6 de Terraform aprobadas. Checkov muestra 6 hallazgos abiertos y falta un despliegue real.
 
-[Ver el código](https://github.com/griffin-it-consulting/aws-container-platform) · [Volver al perfil](../README.md)
+[Ver el código](https://github.com/griffin-it-consulting/aws-container-platform) · [Volver al perfil](../README.es.md)

@@ -2,7 +2,7 @@
 
 <a href="https://griffin-it-consulting.github.io/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/banner.png" alt="Griffin IT Consulting, independent AWS consulting. Cloud architecture for critical business decisions. Written AWS reviews from USD 49." width="100%"></a>
 
-[Services and prices](https://griffin-it-consulting.github.io/services.html) &nbsp;·&nbsp; [Website](https://griffin-it-consulting.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/) &nbsp;·&nbsp; [Español](README.md)
+[Services and prices](https://griffin-it-consulting.github.io/services.html) &nbsp;·&nbsp; [Website](https://griffin-it-consulting.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/) &nbsp;·&nbsp; [Español](README.es.md)
 
 </div>
 
