@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://griffin-it-consulting.github.io/?lang=es"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/refs/heads/main/assets/banner.es.png" alt="Griffin IT Consulting. Consultoría AWS independiente. Revisiones por escrito desde USD 49." width="100%"></a>
+<a href="https://griffin-it-consulting.github.io/?lang=es"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/refs/heads/main/assets/banner.es.png?v=7ad11983" alt="Griffin IT Consulting. Consultoría AWS independiente. Revisiones por escrito desde USD 49." width="100%"></a>
 
 [English](README.md) · [Servicios y precios](https://griffin-it-consulting.github.io/services.html?lang=es) · **[Solicitar una revisión](https://griffin-it-consulting.github.io/contact.html?lang=es)**
 
