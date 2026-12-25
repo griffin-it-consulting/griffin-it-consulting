@@ -1,30 +1,45 @@
-# Elige el punto de partida adecuado
+# Elige un proyecto de AWS
 
-[English](SOLUTIONS.md) · [Portafolio](README.es.md) · [Ficha de proyecto](PROJECT-BRIEF.es.md)
+[English](SOLUTIONS.md) · [Perfil](README.es.md) · [Ficha de proyecto](PROJECT-BRIEF.es.md)
 
-Elige según el problema que necesitas resolver. Una arquitectura define qué construir; un candidato de ingeniería incluye código con aceptación pendiente; una versión preliminar permite evaluar un flujo acotado.
+Empieza por la decisión más cercana a tu caso. Cada proyecto funciona de forma independiente. Los enlaces llevan al código de una prueba concreta y a los controles automáticos más recientes.
 
-| Tu prioridad | Empieza aquí | Qué puedes evaluar hoy |
-| --- | --- | --- |
-| Establecer red, identidad y auditoría | [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.es.md) | Base regional Terraform, perfiles y validación local; quedan hallazgos de seguridad y aceptación real. |
-| Estandarizar verificaciones y entregas de software | [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/README.es.md) | CLI configurable, controles locales y flujos reutilizables; ejecución en GitHub Actions y firma requieren aceptación. |
-| Ejecutar tu aplicación en contenedores en AWS | [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md) | Infraestructura ECS Fargate y configuración de servicios; incorporación de la aplicación y despliegue real requieren validación. |
-| Definir un producto serverless con aislamiento de clientes | [Serverless SaaS Architecture](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/README.es.md) | Arquitectura, diagramas y contratos; aplicación y recursos Terraform sin implementar. |
-| Revisar hallazgos de seguridad y decisiones de respuesta | [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.es.md) | Hallazgos, cobertura y remediación simulada locales; quedan operación real y verificación completa con analizadores de seguridad. |
-| Evaluar el costo de un cambio en Terraform | [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md) | Análisis local, supuestos de costos aportados y propuestas HCL aisladas; quedan catálogos completos e integraciones cloud. |
-| Evaluar ventas con consentimiento y revisión humana | [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md) | Versión preliminar v0.2 del Sales Kit con revisión y entrega simulada; los kits ampliados no forman parte de esa versión. |
+## Costos y capacidad
 
-## Ruta práctica de evaluación
+**[Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md)** · [Código de prueba](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/tests/test_financial.py) · [CI](https://github.com/griffin-it-consulting/aws-intelligent-finops/actions/workflows/local-validation.yml)
 
-1. **Elige un flujo.** Describe entrada, resultado esperado y persona responsable de aceptarlo.
-2. **Revisa la evidencia.** Consulta el estado de entrega y el informe de validación antes de considerar una capacidad verificada.
-3. **Ejecuta la evaluación local documentada.** Usa datos sintéticos o autorizados. Registra el resultado y los requisitos no soportados.
-4. **Define la integración.** Acuerda recursos del cliente, identidad, costos, ingeniería pendiente y criterios de aceptación.
+El ejemplo recupera una inversión de USD 1.500 en seis meses. Antes de presupuestar, sustituye las tarifas y el uso de ejemplo por datos propios. [Ver el ejemplo paso a paso](casos/finops.md)
 
-Combinar proyectos requiere una decisión de integración. DevSecOps aborda la entrega; Container Platform, la ejecución de aplicaciones; Secure Cloud Foundation, la base regional de la cuenta. IAM, redes y estado compartidos necesitan propietarios explícitos. El portafolio no entrega una suite integrada automáticamente para producción.
+**[Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md)** · [Código de prueba](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/tests/test_capacity.py) · [CI](https://github.com/griffin-it-consulting/aws-container-platform/actions/workflows/ci.yml)
 
-## De la evaluación a una propuesta
+La API de ejemplo reserva 256 unidades de CPU y 512 MiB. Una prueba de carga debe confirmar si esa capacidad permite cumplir la meta de latencia. [Ver el ejemplo paso a paso](casos/contenedores.md)
 
-Una revisión de arquitectura debe identificar decisiones y trabajo de implementación. Un piloto debe especificar un flujo medible y su evidencia de aceptación. Una implementación debe definir integración, pruebas de recuperación y transferencia operativa. Soporte, licencia, disponibilidad y costos externos requieren condiciones explícitas.
+## Seguridad e infraestructura
 
-Puedes usar la [ficha de proyecto](PROJECT-BRIEF.es.md) o escribir a [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com) para solicitar una presentación guiada. Indica qué necesitas resolver y qué resultado buscas.
+**[Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.es.md)** · [Código de prueba](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/tests/test_security.py) · [CI](https://github.com/griffin-it-consulting/aws-cloud-security-platform/actions/workflows/checks.yml)
+
+Con severidad HIGH y tres factores desconocidos, el modelo local calcula un rango de 30 a 90. Antes de actuar, comprueba la exposición, la criticidad y la sensibilidad de los datos.
+
+**[Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.es.md)** · [Código de prueba](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/tests/unit/test_plan_guard.py) · [CI](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/actions/workflows/terraform-ci.yml)
+
+El control bloquea un plan rutinario de Terraform que reemplaza un recurso. Falta confirmar quién administra los servicios existentes y validar el plan en la cuenta de destino.
+
+## Entrega de software y diseño de aplicaciones
+
+**[DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/README.es.md)** · [Código de prueba](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/tests/test_platform.py) · [CI](https://github.com/griffin-it-consulting/aws-devsecops-platform/actions/workflows/ci.yml)
+
+La prueba genera dos archivos ZIP y compara sus huellas digitales. La firma y el despliegue aún requieren pruebas en el entorno de destino.
+
+**[Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/README.es.md)** · [Código de prueba](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/tests/test_replay.py) · [CI](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/actions/workflows/checks.yml)
+
+El ejercicio en memoria detecta eventos duplicados y trabajos de otro cliente. Quedan por implementar la aplicación y los recursos desplegables de Terraform.
+
+**[AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md)** · [Código de prueba](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/tests/test_sales.py) · [CI](https://github.com/griffin-it-consulting/aws-ai-business-automation/actions/workflows/checks.yml)
+
+Retirar el consentimiento bloquea una respuesta ya aprobada. La demostración local usa plantillas y simula la entrega. [Ver el ejemplo paso a paso](casos/automatizacion.md)
+
+## Antes de un piloto
+
+Define un resultado medible, quién puede aprobarlo y qué obligaría a revertir el cambio. Si combinas proyectos, acuerda quién administra la red, los roles de IAM y el estado de Terraform. Revisa la licencia de cada repositorio antes de reutilizarlo.
+
+[Describe tu cambio](PROJECT-BRIEF.es.md) · [Comparar servicios](https://griffin-it-consulting.github.io/services.html?lang=es)

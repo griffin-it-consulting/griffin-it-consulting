@@ -1,30 +1,45 @@
-# Choose the right starting point
+# Choose an AWS project
 
-[Español](SOLUTIONS.es.md) · [Portfolio](README.md) · [Project brief](PROJECT-BRIEF.md)
+[Español](SOLUTIONS.es.md) · [Profile](README.md) · [Project brief](PROJECT-BRIEF.md)
 
-Choose by the problem you need to solve. An architecture defines what to build; an engineering candidate includes code awaiting acceptance; a preview lets you evaluate a bounded workflow.
+Start with the decision closest to yours. Each project stands on its own. The links below open the code for a specific test and the latest automated checks.
 
-| Your priority | Start here | What you can evaluate today |
-| --- | --- | --- |
-| Establish network, identity and audit foundations | [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation) | Regional Terraform foundation, profiles and local validation; open security findings and live acceptance remain. |
-| Standardize software checks and releases | [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform) | Configuration-driven CLI, local checks and reusable workflows; GitHub Actions execution and signing need acceptance. |
-| Run your containerized application on AWS | [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform) | ECS Fargate infrastructure source and service configuration; application onboarding and live deployment require validation. |
-| Define a tenant-aware serverless product | [Serverless SaaS Architecture](https://github.com/griffin-it-consulting/aws-serverless-saas-platform) | Architecture, diagrams and contracts; the application and Terraform resources are not implemented. |
-| Review security findings and response decisions | [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform) | Local findings, coverage and remediation simulation; live operations and scanner completion remain. |
-| Assess the cost case for a Terraform change | [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops) | Local analysis, supplied cost assumptions and isolated HCL proposals; complete catalogs and cloud integrations remain. |
-| Evaluate a consent-aware sales workflow | [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation) | Published v0.2 Sales Kit preview with human review and simulated delivery; broader kits are not part of that release. |
+## Cost and capacity
 
-## A practical evaluation path
+**[Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops)** · [Test code](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/tests/test_financial.py) · [CI](https://github.com/griffin-it-consulting/aws-intelligent-finops/actions/workflows/local-validation.yml)
 
-1. **Select one workflow.** Describe the input, expected output and person responsible for accepting it.
-2. **Inspect the evidence.** Read the chosen repository's delivery status and validation report before treating a capability as verified.
-3. **Run its documented local evaluation.** Use synthetic or authorized data. Record the result and any unsupported requirement.
-4. **Scope the integration.** Agree customer-owned resources, identity, costs, remaining engineering and acceptance criteria.
+The example recovers a USD 1,500 investment in six months. Replace the sample rates and usage with your own figures before budgeting. [Walk through the example](casos/finops.en.md)
 
-Combining projects is a separate integration decision. DevSecOps addresses delivery; Container Platform addresses workload runtime; Secure Cloud Foundation addresses the account's regional baseline. Shared IAM, networking and state need explicit ownership. The portfolio does not provide an automatically integrated production suite.
+**[Container Platform](https://github.com/griffin-it-consulting/aws-container-platform)** · [Test code](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/tests/test_capacity.py) · [CI](https://github.com/griffin-it-consulting/aws-container-platform/actions/workflows/ci.yml)
 
-## From evaluation to a proposal
+The sample API reserves 256 CPU units and 512 MiB. A load test must establish whether that capacity meets the latency target. [Walk through the example](casos/contenedores.en.md)
 
-An architecture review should identify decisions and implementation work. A pilot should name one measurable workflow and its acceptance evidence. An implementation should specify environment integration, recovery tests and handover. Support, licensing, availability commitments and third-party costs require explicit terms.
+## Security and infrastructure
 
-Use the [project brief](PROJECT-BRIEF.md) or email [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com) for a guided walkthrough. Include the problem you need to solve and your intended outcome.
+**[Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform)** · [Test code](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/tests/test_security.py) · [CI](https://github.com/griffin-it-consulting/aws-cloud-security-platform/actions/workflows/checks.yml)
+
+With severity HIGH and three unknown factors, the local model gives a range of 30–90. Check exposure, criticality and data sensitivity before acting on a real finding.
+
+**[Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation)** · [Test code](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/tests/unit/test_plan_guard.py) · [CI](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/actions/workflows/terraform-ci.yml)
+
+A routine Terraform plan that replaces a resource is blocked. Check ownership of existing services and validate the plan in the target account.
+
+## Software delivery and application design
+
+**[DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform)** · [Test code](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/tests/test_platform.py) · [CI](https://github.com/griffin-it-consulting/aws-devsecops-platform/actions/workflows/ci.yml)
+
+The packaging test builds two ZIPs and compares their digests. Signing and deployment still need a trial in the target environment.
+
+**[Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform)** · [Test code](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/tests/test_replay.py) · [CI](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/actions/workflows/checks.yml)
+
+The replay exercise flags duplicate events and mismatched tenants in memory. The application and deployable Terraform resources remain to be built.
+
+**[AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation)** · [Test code](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/tests/test_sales.py) · [CI](https://github.com/griffin-it-consulting/aws-ai-business-automation/actions/workflows/checks.yml)
+
+Withdrawing consent blocks a previously approved reply. The local demo uses templates and a simulated delivery channel. [Walk through the example](casos/automatizacion.en.md)
+
+## Planning a pilot
+
+Pick one measurable outcome, name the person who can approve it and decide what would trigger a rollback. If you combine projects, agree on who manages the network, IAM roles and Terraform state. Review each repository’s license before reuse.
+
+[Describe your change](PROJECT-BRIEF.md) · [Compare services](https://griffin-it-consulting.github.io/services.html)

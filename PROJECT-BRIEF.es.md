@@ -1,22 +1,21 @@
-# Ficha para consultar por un proyecto
+# Solicita una revisión de AWS
 
-[English](PROJECT-BRIEF.md) · [Elegir una solución](SOLUTIONS.es.md)
+[English](PROJECT-BRIEF.md) · [Perfil](README.es.md) · [Servicios y precios](https://griffin-it-consulting.github.io/services.html?lang=es)
 
-Completa los campos que conozcas y envía tu consulta a [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com). Los demás detalles se pueden definir después.
+Usa el [formulario de consulta](https://griffin-it-consulting.github.io/contact.html?lang=es) o copia estas tres preguntas en un correo a [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com).
 
 ```text
-Problema de negocio:
-Flujo prioritario (entrada → resultado → quién lo utiliza):
-Entorno actual (descripción general):
-Proyecto de interés (o «ayuda para elegir»):
-Servicio esperado (revisión / piloto / implementación / transferencia):
-Criterios de éxito y responsable de aceptación:
-Restricciones y plazo objetivo:
-Presupuesto orientativo, licencia y soporte (si están definidos):
+¿Qué funciona hoy y qué cambiaría?
+¿Qué decisión necesitas tomar?
+¿Para cuándo necesitas una respuesta?
 ```
 
-Si es tu primera consulta, basta con completar problema, entorno y resultado esperado. Los demás campos ayudan a precisar el alcance después.
+> Nuestra API se vuelve lenta entre las 12 y las 16 horas. Antes del viernes debemos decidir si programar una tarea adicional de ECS o mantenerla todo el día. ¿Podemos mantener la latencia p95 por debajo de 300 ms sin aumentar los errores?
 
-Ejemplo: «Necesitamos un proceso repetible para desplegar una API en contenedores. El piloto debe demostrar entrega aprobada y rollback en un entorno de pruebas designado. La red existente debe seguir bajo responsabilidad de nuestro equipo de plataforma».
+[Ver el informe de ejemplo para esta consulta](https://griffin-it-consulting.github.io/assets/reports/review-es.html)
 
-No incluyas credenciales, tokens, registros de clientes ni archivos de arquitectura confidenciales. Acuerda un intercambio privado adecuado antes de compartir material sensible.
+## Datos opcionales
+
+Si los conoces, agrega la región de AWS, el uso previsto, el rango de presupuesto, las restricciones de acceso y quién aprobará el cambio. Puedes incluir un [proyecto de referencia](SOLUTIONS.es.md) para explicar el alcance.
+
+Basta con una descripción general. Omite credenciales, identificadores de cuenta, datos de clientes, registros sin filtrar y diagramas confidenciales. Si la revisión requiere más detalles, podemos acordar un canal privado.

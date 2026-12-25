@@ -1,49 +1,47 @@
 <div align="center">
 
-<a href="https://griffin-it-consulting.github.io/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/banner.png" alt="Griffin IT Consulting, independent AWS consulting. Cloud architecture for critical business decisions. Written AWS reviews from USD 49." width="100%"></a>
+<a href="https://griffin-it-consulting.github.io/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/banner.png" alt="Griffin IT Consulting. Independent AWS consulting. Written reviews from USD 49." width="100%"></a>
 
-[Services and prices](https://griffin-it-consulting.github.io/services.html) &nbsp;·&nbsp; [Website](https://griffin-it-consulting.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/) &nbsp;·&nbsp; [Español](README.es.md)
+[Español](README.es.md) · [Sample report](https://griffin-it-consulting.github.io/assets/reports/review-en.html) · [Services and pricing](https://griffin-it-consulting.github.io/services.html) · [Request a review](https://griffin-it-consulting.github.io/contact.html)
 
 </div>
 
-I'm **Emanuel G.Michea**, a cloud consultant based in Chile. I help teams on AWS decide what to change, what it will cost and how to check that it worked.
+I’m **Emanuel González Michea**, an independent AWS consultant based in Chile. I help engineering teams decide whether to ship a change, test it first or rethink the design. My written reviews cover the expected cost, access permissions and what to check before rollout.
 
-## Cost and architecture review
+## Should an API run an extra ECS task all day?
 
-For teams already on AWS or about to make a change. I review costs, permissions and risks, and leave the acceptance criteria and rollback steps defined.
+In this example, traffic peaks for four predictable hours a day. Adding a third task during that window costs **USD 6 more per month** in compute. Keeping it running around the clock adds **USD 36**.
 
-| Timeline | You get | Price |
-| :-- | :-- | :-- |
-| **5 business days** once I have the information I need | **A report with 3 prioritized improvements**, a pilot plan and one meeting | **Fixed**, agreed before work starts |
+I’d test the scheduled task first. It should be ready before the peak, keep p95 latency below 300 ms and leave the error rate at or below baseline.
 
-[Prepare a brief](PROJECT-BRIEF.md)
+[Read the one-page report](https://griffin-it-consulting.github.io/assets/reports/review-en.pdf) · [Check the assumptions and rollback plan](https://griffin-it-consulting.github.io/assets/reports/review-en.html)
+
+*The workload, rate and thresholds are illustrative.*
 
 ## AWS Architecture Series
 
-Seven projects of my own for evaluating cloud decisions before they reach production. They are demonstrations, not client work.
+I built these seven reference projects to explore AWS decisions with sample data. Each one links to its code or design, setup instructions and validation results.
 
-| | Project | What it addresses | Built with | Checks |
-| :-: | :-- | :-- | :-- | :-- |
-| 01 | **[Secure&nbsp;Cloud&nbsp;Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation)** | Network, identity and audit for one AWS account | Terraform | [![Check status of Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/actions/workflows/terraform-ci.yml/badge.svg?branch=main)](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/actions/workflows/terraform-ci.yml) |
-| 02 | **[DevSecOps&nbsp;Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform)** | Reproducible software releases with evidence | Python&nbsp;·&nbsp;Terraform | [![Check status of DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/griffin-it-consulting/aws-devsecops-platform/actions/workflows/ci.yml) |
-| 03 | **[Container&nbsp;Platform](https://github.com/griffin-it-consulting/aws-container-platform)** | Private ECS Fargate services, sized before rollout | Python&nbsp;·&nbsp;Terraform | [![Check status of Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/griffin-it-consulting/aws-container-platform/actions/workflows/ci.yml) |
-| 04 | **[Serverless&nbsp;SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform)** | Tenant isolation for a SaaS product (design and contracts) | Architecture | [![Check status of Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/actions/workflows/checks.yml) |
-| 05 | **[Cloud&nbsp;Security&nbsp;&&nbsp;CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform)** | Priority of security findings and which facts are missing | Python&nbsp;·&nbsp;React | [![Check status of Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/griffin-it-consulting/aws-cloud-security-platform/actions/workflows/checks.yml) |
-| 06 | **[Intelligent&nbsp;FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops)** | Cost and payback period of a Terraform change | Python&nbsp;·&nbsp;React | [![Check status of Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/actions/workflows/local-validation.yml/badge.svg?branch=main)](https://github.com/griffin-it-consulting/aws-intelligent-finops/actions/workflows/local-validation.yml) |
-| 07 | **[AI&nbsp;Business&nbsp;Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation)** | Sales with consent and human approval | Python | [![Check status of AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/griffin-it-consulting/aws-ai-business-automation/actions/workflows/checks.yml) |
+| Project | Question you can explore |
+| --- | --- |
+| [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation) | Which network routes, IAM roles and audit logs does a new AWS account need? |
+| [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform) | Can two builds produce the same release ZIP? |
+| [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform) | How much CPU and memory will an ECS service reserve as it scales? |
+| [Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform) | How should a worker handle a duplicate job or a tenant mismatch? |
+| [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform) | Which missing facts could change the priority of a security finding? |
+| [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops) | How long would a Terraform change take to pay for itself? |
+| [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation) | Can a sales team check consent and approve a reply before simulated delivery? |
 
-[Which one fits my case?](SOLUTIONS.md)
+[Compare demos, tests and limitations](SOLUTIONS.md) · [Explore architecture diagrams](https://griffin-it-consulting.github.io/#case-4)
 
 ## Credentials
 
-<a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" alt="Badge: AWS Certified Developer – Associate" height="26" align="center"></a>&nbsp; **[AWS Certified Developer – Associate](https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543)** &nbsp;&nbsp;&nbsp; <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" alt="Badge: CompTIA Security+ ce" height="26" align="center"></a>&nbsp; **[CompTIA Security+ ce](https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce)**
+<img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" alt="" height="26" align="center"> [AWS Certified Developer – Associate](https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543) · <img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" alt="" height="26" align="center"> [CompTIA Security+ ce](https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce)
 
-<a href="https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/icons/credly.svg" alt="Credly" height="26" align="center"></a>&nbsp; [Additional training](https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly) (Linux Foundation, Cisco and AWS Educate)
+Higher Technical Degree in Cloud Administration, Instituto Profesional Providencia, Chile. Graduated with distinction.
 
-Higher Technical Degree in Cloud Administration, Instituto Profesional Providencia. Graduated with distinction.
+## Discuss an AWS change
 
-<a href="https://www.cnachile.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/cna-advanced-badge-hd.png" alt="Seal of the institute: CNA-Chile, Advanced Level accreditation, 4 years, until December 17, 2029" height="40" align="center"></a> &nbsp; <a href="https://ipp.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-great-place-to-work-transparent.png" alt="Seal of the institute: Great Place to Work Chile, September 2025 to September 2026" height="40" align="center"></a>
+[Request a review](https://griffin-it-consulting.github.io/contact.html) or email [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com) with the proposed change, the decision you need to make and your target date.
 
-## Contact
-
-Tell me what you want to change and by when: [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)
+[Project brief](PROJECT-BRIEF.md) · [LinkedIn](https://www.linkedin.com/in/griffin-it-consulting/) · [Griffin IT Consulting](https://griffin-it-consulting.github.io/)
