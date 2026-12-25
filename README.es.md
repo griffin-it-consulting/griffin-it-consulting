@@ -2,37 +2,35 @@
 
 <a href="https://griffin-it-consulting.github.io/?lang=es"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/banner.es.png" alt="Griffin IT Consulting. Consultoría AWS independiente. Revisiones por escrito desde USD 49." width="100%"></a>
 
-[English](README.md) · [Informe de ejemplo](https://griffin-it-consulting.github.io/assets/reports/review-es.html) · [Servicios y precios](https://griffin-it-consulting.github.io/services.html?lang=es) · [Solicitar una revisión](https://griffin-it-consulting.github.io/contact.html?lang=es)
+[English](README.md) · [Servicios y precios](https://griffin-it-consulting.github.io/services.html?lang=es) · **[Solicitar una revisión](https://griffin-it-consulting.github.io/contact.html?lang=es)**
 
 </div>
 
-Soy **Emanuel González Michea**, consultor AWS independiente en Chile. Ayudo a equipos de ingeniería a decidir si conviene desplegar un cambio, probarlo primero o replantear el diseño. En cada informe explico el costo estimado, los permisos necesarios y qué comprobar antes del despliegue.
+Soy **Emanuel González Michea**, consultor AWS independiente en Chile. Reviso costos, permisos de acceso y cambios de infraestructura en Terraform y Amazon ECS. Te explico por escrito qué cambiaría, por qué y cómo lo probaría antes de pasar a producción.
 
-## ¿Conviene mantener una tarea adicional de ECS todo el día?
+## ¿Necesita esta API una tercera tarea de ECS todo el día?
 
-En este ejemplo, una API concentra su mayor demanda en cuatro horas previsibles al día. Ejecutar una tercera tarea solo en esa franja suma **USD 6 al mes** en cómputo. Mantenerla activa todo el día suma **USD 36**.
+> **Mantén dos tareas en producción.** En preproducción, reproduce el mismo pico de tráfico con dos tareas y luego con tres.
 
-Primero probaría la opción programada. La tarea debe estar lista antes del pico, la latencia p95 debe mantenerse por debajo de 300 ms y la tasa de errores no debe aumentar.
+En este ejemplo, la demanda se concentra entre las 12 y las 16 horas. Con una tarifa ficticia de USD 0,05 por hora de tarea, el cómputo adicional cuesta **USD 6** por las 120 horas punta de un mes de 30 días o **USD 36** por las 720 horas del mes.
 
-[Leer el informe de una página](https://griffin-it-consulting.github.io/assets/reports/review-es.pdf) · [Ver los supuestos y el plan de reversión](https://griffin-it-consulting.github.io/assets/reports/review-es.html)
+Solo propondría un piloto si la tercera tarea está lista antes del pico, la latencia p95 se mantiene por debajo de 300 ms durante toda la franja y la tasa de errores no aumenta respecto de la prueba con dos tareas.
 
-*La carga, la tarifa y los umbrales son ilustrativos.*
+[Leer el informe de ejemplo y el plan de reversión](https://griffin-it-consulting.github.io/assets/reports/review-es.html) · [PDF de una página](https://griffin-it-consulting.github.io/assets/reports/review-es.pdf)
 
 ## Serie de arquitectura AWS
 
-Creé estos siete proyectos de referencia para evaluar decisiones en AWS con datos de ejemplo. En cada uno puedes consultar el código o el diseño, las instrucciones y las pruebas.
+Creé estos proyectos de referencia con datos ficticios. Puedes [probar los siete ejemplos en tu equipo](SOLUTIONS.es.md) sin credenciales de AWS.
 
-| Proyecto | Decisión que puedes explorar |
-| --- | --- |
-| [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.es.md) | ¿Qué rutas, permisos de IAM y registros de auditoría necesita una cuenta nueva? |
-| [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/README.es.md) | ¿Se obtiene el mismo ZIP al generar una versión dos veces? |
-| [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md) | ¿Cuánta CPU y memoria reservará un servicio de ECS al escalar? |
-| [Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/README.es.md) | ¿Qué debe hacer el sistema si un trabajo se repite o pertenece a otro cliente? |
-| [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.es.md) | ¿Qué datos faltan para decidir qué hallazgo atender primero? |
-| [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md) | ¿Cuánto tardaría en recuperarse la inversión en un cambio de Terraform? |
-| [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md) | ¿Cómo verificar el consentimiento y aprobar una respuesta antes de simular el envío? |
+- [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md) — Comprueba cómo USD 50 más al mes alargan el plazo de recuperación de 6 a 7,5 meses.
+- [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md) — Compara las reservas de CPU y memoria con una y dos tareas de ECS.
+- [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.es.md) — Descubre por qué un hallazgo de gravedad alta puede recibir entre 30 y 90 puntos.
+- [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.es.md) — Detecta si un plan rutinario de Terraform reemplaza un recurso.
+- [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/README.es.md) — Comprueba si al empaquetar dos veces la misma versión se obtienen archivos ZIP idénticos.
+- [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md) — Verifica si retirar el consentimiento bloquea una respuesta ya aprobada.
+- [Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/README.es.md) — Detecta eventos duplicados y trabajos que pertenecen a otro cliente.
 
-[Comparar demostraciones, pruebas y límites](SOLUTIONS.es.md) · [Explorar diagramas de arquitectura](https://griffin-it-consulting.github.io/?lang=es#case-4)
+[Explorar los diagramas de arquitectura](https://griffin-it-consulting.github.io/?lang=es#case-4)
 
 ## Credenciales
 

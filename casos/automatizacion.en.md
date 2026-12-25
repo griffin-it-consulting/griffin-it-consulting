@@ -1,25 +1,29 @@
-# What if consent changes after approval?
+# What if a contact withdraws consent after approval?
 
-[Español](automatizacion.md) · [Compare projects](../SOLUTIONS.md) · [Profile](../README.md)
+[Español](automatizacion.md) · [All examples](../SOLUTIONS.md) · [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation)
 
-*Illustrative example using synthetic data. All results are independent of client work.*
+**Stop the message before delivery.** A sales representative drafts a reply from a template. A second person approves it. The contact then withdraws consent. The example checks consent again at delivery time.
 
-A sales representative prepares a reply from a template. A second person approves it, but the contact withdraws consent before delivery.
-
-| Event | Expected outcome |
+| Scenario | Expected outcome |
 | --- | --- |
-| The requester tries to approve their own reply | Approval is blocked. |
-| The contact withdraws consent after approval | The simulated delivery is blocked. |
-| A previously delivered event arrives again after a restart | The local history still contains a single delivery. |
+| The requester tries to approve their own reply | The system rejects the approval. |
+| The contact withdraws consent after approval | The system blocks the simulated delivery. |
+| A delivered event arrives again after a restart | The history still contains a single delivery. |
 
-Before connecting a real channel, identify which system holds the latest consent record and how the team will handle a failed check. These tests use a temporary SQLite database and send no messages.
+Before connecting a real channel, I’d identify the authoritative consent record and agree on what the team should do if that record is unavailable.
 
-## Reproduce the example
+## Try it locally
 
-Follow the [AI Business Automation quick start](https://github.com/griffin-it-consulting/aws-ai-business-automation#quick-start) and run this command from the project root.
+From the root of [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation), use Python 3.10 or later.
 
 ```sh
 python -m unittest discover -s tests -p test_sales.py -v
 ```
 
-[View tests](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/tests/test_sales.py) · [Discuss a similar case](../PROJECT-BRIEF.md)
+Look for `test_revoked_consent_blocks_existing_approval`. It uses a temporary SQLite database and sends no messages.
+
+[Source](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/automation_platform/engine.py) · [Tests](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/tests/test_sales.py) · [GitHub Actions](https://github.com/griffin-it-consulting/aws-ai-business-automation/actions/workflows/checks.yml)
+
+---
+
+[Request a review for your project](https://griffin-it-consulting.github.io/contact.html?service=Business%20automation) · [What to include](../PROJECT-BRIEF.md)

@@ -1,25 +1,29 @@
-# ¿Qué pasa si se retira el consentimiento tras la aprobación?
+# ¿Qué pasa si el contacto retira su consentimiento tras la aprobación?
 
-[English](automatizacion.en.md) · [Comparar proyectos](../SOLUTIONS.es.md) · [Perfil](../README.es.md)
+[English](automatizacion.en.md) · [Todos los ejemplos](../SOLUTIONS.es.md) · [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md)
 
-*Ejemplo con datos ficticios. Las cifras y los resultados no corresponden a un cliente.*
+**El envío debe detenerse.** Una persona del equipo comercial prepara una respuesta con una plantilla. Otra la aprueba y luego el contacto retira su consentimiento. El ejemplo vuelve a comprobarlo justo antes de la entrega.
 
-Una persona del equipo comercial prepara una respuesta con una plantilla. Otra la aprueba, pero el contacto retira su consentimiento antes del envío.
-
-| Evento | Resultado esperado |
+| Escenario | Resultado esperado |
 | --- | --- |
-| Quien solicita la respuesta intenta aprobarla | El sistema bloquea la aprobación. |
-| El contacto retira su consentimiento después de la aprobación | El sistema bloquea la entrega simulada. |
-| Tras reiniciar, vuelve a llegar un evento ya procesado | El historial local conserva una sola entrega. |
+| Quien solicita la respuesta intenta aprobarla | El sistema rechaza la aprobación. |
+| El contacto retira el consentimiento tras la aprobación | El sistema bloquea la entrega simulada. |
+| Tras un reinicio se repite un evento ya entregado | El historial conserva una sola entrega. |
 
-Antes de conectar un canal real, define dónde se registra el consentimiento vigente y qué hará el equipo si la comprobación falla. Estas pruebas usan una base temporal de SQLite y no envían mensajes.
+Antes de conectar un canal real, identificaría dónde se registra el consentimiento vigente y acordaría con el equipo qué hacer si ese registro no está disponible.
 
-## Cómo reproducirlo
+## Prueba local
 
-Sigue el [inicio rápido de AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md#inicio-rápido) y ejecuta el comando desde la raíz del proyecto.
+Desde la raíz de [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md), usa Python 3.10 o posterior.
 
 ```sh
 python -m unittest discover -s tests -p test_sales.py -v
 ```
 
-[Ver las pruebas](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/tests/test_sales.py) · [Consultar por un caso similar](../PROJECT-BRIEF.es.md)
+Busca `test_revoked_consent_blocks_existing_approval`. Usa una base temporal de SQLite y no envía mensajes.
+
+[Código](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/automation_platform/engine.py) · [Pruebas](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/tests/test_sales.py) · [GitHub Actions](https://github.com/griffin-it-consulting/aws-ai-business-automation/actions/workflows/checks.yml)
+
+---
+
+[Solicitar una revisión de tu proyecto](https://griffin-it-consulting.github.io/contact.html?service=Business%20automation&lang=es) · [Qué datos enviar](../PROJECT-BRIEF.es.md)

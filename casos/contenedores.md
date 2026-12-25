@@ -1,26 +1,30 @@
-# ¿Cuánta capacidad reservaría ECS?
+# ¿Basta una segunda tarea de ECS para acelerar una API?
 
-[English](contenedores.en.md) · [Comparar proyectos](../SOLUTIONS.es.md) · [Perfil](../README.es.md)
+[English](contenedores.en.md) · [Todos los ejemplos](../SOLUTIONS.es.md) · [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md)
 
-*Ejemplo con datos ficticios. Las cifras y los resultados no corresponden a un cliente.*
-
-La API de ejemplo tiene una cantidad fija de tareas. Por eso coinciden la capacidad mínima, la deseada y la máxima.
+**Primero haría una prueba de carga.** La configuración de ejemplo indica cuántos recursos reserva ECS. Para saber si las solicitudes terminan antes, hay que medir los tiempos de respuesta con la misma carga.
 
 | Configuración | Tareas | Unidades de CPU | Memoria |
 | --- | ---: | ---: | ---: |
 | API de ejemplo | 1 | 256 | 512 MiB |
-| Dos tareas idénticas | 2 | 512 | 1.024 MiB |
+| Proyección con dos copias | 2 | 512 | 1.024 MiB |
 
-La segunda fila muestra el doble de recursos por cálculo. El tiempo de respuesta sigue siendo una incógnita. Antes de aumentar la capacidad, reproduce la misma carga punta en ambas configuraciones y compara la latencia p95 y los errores.
+Mantén la imagen, los datos y la tasa de solicitudes. Compara la latencia p95 y la tasa de errores con una tarea y luego con dos. Si la latencia apenas cambia, investiga dónde está la demora antes de pagar por más capacidad.
 
-[Ver otro ejemplo con capacidad programada](https://griffin-it-consulting.github.io/assets/reports/review-es.html)
+[Ver otro ejemplo sobre programar una tercera tarea en hora punta](https://griffin-it-consulting.github.io/assets/reports/review-es.html)
 
-## Cómo reproducirlo
+## Prueba local
 
-Sigue el [inicio rápido de Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md#inicio-rápido) y ejecuta el comando desde la raíz del proyecto.
+Desde la raíz de [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md), usa un entorno de Python con las dependencias de [requirements.txt](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/requirements.txt).
 
 ```sh
 python -m container_platform capacity --config config/platform.example.yaml
 ```
 
-[Ver las pruebas](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/tests/test_capacity.py) · [Consultar por un caso similar](../PROJECT-BRIEF.es.md)
+La primera fila sale de `totals.desired`. La segunda se calcula multiplicando por dos. El comando lee un archivo local y no ejecuta una prueba de carga.
+
+[Código](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/container_platform/capacity.py) · [Pruebas](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/tests/test_capacity.py) · [GitHub Actions](https://github.com/griffin-it-consulting/aws-container-platform/actions/workflows/ci.yml)
+
+---
+
+[Solicitar una revisión de tu proyecto](https://griffin-it-consulting.github.io/contact.html?service=ECS%20Fargate&lang=es) · [Qué datos enviar](../PROJECT-BRIEF.es.md)
