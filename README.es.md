@@ -1,36 +1,52 @@
 <div align="center">
 
-<a href="https://griffin-it-consulting.github.io/?lang=es"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/refs/heads/main/assets/banner.es.png?v=7ad11983" alt="Griffin IT Consulting. Consultoría AWS independiente. Revisiones por escrito desde USD 49." width="100%"></a>
+<a href="https://griffin-it-consulting.github.io/?lang=es"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/griffin-mark.png" alt="Griffin IT Consulting" width="66"></a>
 
-[English](README.md) · [Servicios y precios](https://griffin-it-consulting.github.io/services.html?lang=es) · **[Solicitar una revisión](https://griffin-it-consulting.github.io/contact.html?lang=es)**
+# Emanuel G.Michea
+
+**Griffin IT Consulting** · AWS · Terraform · DevSecOps · FinOps
+
+[English](README.md) · [Proyectos](https://griffin-it-consulting.github.io/?lang=es#projects) · [Servicios y precios](https://griffin-it-consulting.github.io/?lang=es#services) · [LinkedIn](https://www.linkedin.com/in/emanuel-g-michea-b6b202449/)
 
 </div>
 
-Soy **Emanuel González Michea**, consultor AWS independiente en Chile. Reviso costos, permisos de acceso y cambios de infraestructura en Terraform y Amazon ECS. Te explico por escrito qué cambiaría, por qué y cómo lo probaría antes de pasar a producción.
+Soy consultor AWS independiente en Chile. Ayudo a equipos de ingeniería a decidir qué permisos corregir, dónde revisar el gasto y cómo probar un cambio antes de llevarlo a producción.
 
-## ¿Necesita esta API una tercera tarea de ECS todo el día?
+## Proyectos destacados
 
-> **Mantén dos tareas en producción.** En preproducción, reproduce el mismo pico de tráfico con dos tareas y luego con tres.
+**7 proyectos** · 5 con pruebas en AWS · 2 simulaciones locales · 44 capturas
 
-En este ejemplo, la demanda se concentra entre las 12 y las 16 horas. Con una tarifa ficticia de USD 0,05 por hora de tarea, el cómputo adicional cuesta **USD 6** por las 120 horas punta de un mes de 30 días o **USD 36** por las 720 horas del mes.
+| Proyecto | Resultado observado | Evidencia |
+| --- | --- | --- |
+| **[Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.es.md#probada-en-aws)** · AWS | S3 tenía activos los cuatro bloqueos de acceso público y cifrado con KMS. | [Capturas](https://griffin-it-consulting.github.io/?lang=es#evidence-secure-cloud-foundation) · [CI](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/actions/runs/52077180489) |
+| **[Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md#probada-en-aws)** · AWS parcial | Athena y DynamoDB coincidieron en USD 146 con datos ficticios. | [Capturas](https://griffin-it-consulting.github.io/?lang=es#evidence-intelligent-finops) · [CI](https://github.com/griffin-it-consulting/aws-intelligent-finops/actions/runs/52077176388) |
+| **[DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/README.es.md#probada-en-aws)** · AWS | AWS WAF permitió la petición normal (200) y bloqueó la simulada (403). | [Capturas](https://griffin-it-consulting.github.io/?lang=es#evidence-devsecops-platform) · [CI](https://github.com/griffin-it-consulting/aws-devsecops-platform/actions/runs/52077163380) |
 
-Solo propondría un piloto si la tercera tarea está lista antes del pico, la latencia p95 se mantiene por debajo de 300 ms durante toda la franja y la tasa de errores no aumenta respecto de la prueba con dos tareas.
+En FinOps se probaron seis de siete componentes. El monitor de anomalías quedó pendiente. Los USD 146 corresponden a datos de prueba.
 
-[Leer el informe de ejemplo y el plan de reversión](https://griffin-it-consulting.github.io/assets/reports/review-es.html) · [PDF de una página](https://griffin-it-consulting.github.io/assets/reports/review-es.pdf)
+<details>
+<summary><b>Ver los otros cuatro proyectos</b></summary>
 
-## Serie de arquitectura AWS
+| Proyecto | Resultado observado | Evidencia |
+| --- | --- | --- |
+| **[Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md#probada-en-aws)** · AWS | Dos tareas saludables en Fargate. Las rutas de salud devolvieron 200. | [Capturas](https://griffin-it-consulting.github.io/?lang=es#evidence-container-platform) · [CI](https://github.com/griffin-it-consulting/aws-container-platform/actions/runs/52077167005) |
+| **[Cloud Security Platform](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.es.md#probada-en-aws)** · AWS | DynamoDB registró las 9 alertas de prueba. Ninguna llegó a la cola de errores. | [Capturas](https://griffin-it-consulting.github.io/?lang=es#evidence-cloud-security-platform) · [CI](https://github.com/griffin-it-consulting/aws-cloud-security-platform/actions/runs/52077171863) |
+| **[Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/README.es.md#probada-en-local)** · Local | El simulador detectó el duplicado y rechazó una tarea de otra empresa. | [Capturas](https://griffin-it-consulting.github.io/?lang=es#evidence-serverless-saas-platform) · [CI](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/actions/runs/52077188265) |
+| **[AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md#probada-en-local)** · Local | Dos ejecuciones sobre SQLite conservaron un contacto y un único envío simulado. | [Capturas](https://griffin-it-consulting.github.io/?lang=es#evidence-ai-business-automation) · [CI](https://github.com/griffin-it-consulting/aws-ai-business-automation/actions/runs/52077184621) |
 
-Creé estos proyectos de referencia con datos ficticios. Puedes [probar los siete ejemplos en tu equipo](SOLUTIONS.es.md) sin credenciales de AWS.
+Las pruebas de SaaS y automatización se ejecutaron en local y en GitHub Actions. La entrega de mensajes se simuló.
 
-- [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md) — Comprueba cómo USD 50 más al mes alargan el plazo de recuperación de 6 a 7,5 meses.
-- [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md) — Compara las reservas de CPU y memoria con una y dos tareas de ECS.
-- [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.es.md) — Descubre por qué un hallazgo de gravedad alta puede recibir entre 30 y 90 puntos.
-- [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.es.md) — Detecta si un plan rutinario de Terraform reemplaza un recurso.
-- [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/README.es.md) — Comprueba si al empaquetar dos veces la misma versión se obtienen archivos ZIP idénticos.
-- [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md) — Verifica si retirar el consentimiento bloquea una respuesta ya aprobada.
-- [Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/README.es.md) — Detecta eventos duplicados y trabajos que pertenecen a otro cliente.
+</details>
 
-[Explorar los diagramas de arquitectura](https://griffin-it-consulting.github.io/?lang=es#case-4)
+[Reproducir los siete ejemplos](SOLUTIONS.es.md) · [Explorar la galería](https://griffin-it-consulting.github.io/?lang=es#evidence-secure-cloud-foundation)
+
+## Cómo evalúo un cambio en AWS
+
+¿Conviene mantener una tercera tarea de ECS activa todo el día? En el ejemplo, limitarla a cuatro horas diarias reduciría el costo adicional de USD 36 a USD 6 al mes. Antes de aprobar el cambio, comprobaría la latencia y la tasa de errores en preproducción. Las cifras son ilustrativas.
+
+[Leer el informe de ejemplo](https://griffin-it-consulting.github.io/assets/reports/review-es.html) · [PDF de una página](https://griffin-it-consulting.github.io/assets/reports/review-es.pdf)
+
+**[Solicitar una revisión](https://griffin-it-consulting.github.io/?lang=es#contacto)** · [Ficha de proyecto](PROJECT-BRIEF.es.md) · [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)
 
 ## Credenciales
 
@@ -38,8 +54,4 @@ Creé estos proyectos de referencia con datos ficticios. Puedes [probar los siet
 
 Técnico de Nivel Superior en Administración en la Nube por el Instituto Profesional Providencia, Chile. Titulado con distinción.
 
-## Hablemos de tu cambio en AWS
-
-[Solicita una revisión](https://griffin-it-consulting.github.io/contact.html?lang=es) o escribe a [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com). Cuéntame qué quieres cambiar, qué decisión necesitas tomar y para cuándo.
-
-[Ficha de proyecto](PROJECT-BRIEF.es.md) · [LinkedIn](https://www.linkedin.com/in/griffin-it-consulting/) · [Griffin IT Consulting](https://griffin-it-consulting.github.io/?lang=es)
+[AMD ROCm Certified Associate](https://www.credly.com/badges/f972389d-ac86-4ac6-8838-763461348dc6) · [Credly](https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly)
