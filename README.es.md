@@ -55,12 +55,13 @@ Athena y DynamoDB coincidieron en <strong>USD 146</strong> con datos ficticios. 
 
 [Informe](https://griffin-it-consulting.github.io/assets/reports/review-es.html) · [PDF](https://griffin-it-consulting.github.io/assets/reports/review-es.pdf) · [Ficha](PROJECT-BRIEF.es.md) · [Correo](mailto:emanuelgm1998@gmail.com)
 
-## Credenciales &nbsp;<a href="https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/credly.png" alt="Credly by Pearson" height="25" align="middle"></a>
+## Credenciales
 
 <p>
 <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" alt="" height="30" align="middle">&nbsp; AWS Certified Developer – Associate</a><br>
 <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" alt="" height="30" align="middle">&nbsp; CompTIA Security+ ce</a><br>
-<a href="https://www.credly.com/badges/f972389d-ac86-4ac6-8838-763461348dc6"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/amd-rocm-associate.png" alt="" height="30" align="middle">&nbsp; AMD ROCm Certified Associate</a>
+<a href="https://www.credly.com/badges/f972389d-ac86-4ac6-8838-763461348dc6"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/amd-rocm-associate.png" alt="" height="30" align="middle">&nbsp; AMD ROCm Certified Associate</a><br>
+<a href="https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/credly.png" alt="Credly by Pearson" height="17" align="middle"></a>
 </p>
 
 **Técnico de Nivel Superior en Administración en la Nube**<br>
