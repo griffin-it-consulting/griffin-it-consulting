@@ -1,7 +1,5 @@
 <div align="center">
 
-<a href="https://griffin-it-consulting.github.io/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/refs/heads/main/assets/banner.png?v=92401c50" alt="Griffin IT Consulting. Independent AWS consulting. Written reviews from USD 49." width="100%"></a>
-
 [Español](README.es.md) · [Services and pricing](https://griffin-it-consulting.github.io/services.html) · **[Request a review](https://griffin-it-consulting.github.io/contact.html)**
 
 </div>
@@ -42,4 +40,4 @@ Higher Technical Degree in Cloud Administration, Instituto Profesional Providenc
 
 [Request a review](https://griffin-it-consulting.github.io/contact.html) or email [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com) with the proposed change, the decision you need to make and your target date.
 
-[Project brief](PROJECT-BRIEF.md) · [LinkedIn](https://www.linkedin.com/in/griffin-it-consulting/) · [Griffin IT Consulting](https://griffin-it-consulting.github.io/)
+[Project brief](PROJECT-BRIEF.md) · [LinkedIn](https://www.linkedin.com/in/griffin-it-consulting/)
