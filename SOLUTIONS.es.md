@@ -8,7 +8,7 @@ Elige la pregunta más cercana a tu caso. Cada ejemplo incluye mi recomendación
 
 **[¿Se recupera la inversión en seis meses?](casos/finops.md)**
 
-Con USD 50 de gasto adicional al mes, la inversión de USD 1.500 se recupera en seis meses. Mira qué pasa si ese gasto se duplica. [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md)
+En este ejemplo, ahorrar USD 300 al mes y gastar USD 50 en operación deja USD 250 netos. Así se recuperan USD 1.500 en seis meses. Prueba qué pasa si el gasto operativo se duplica. [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md)
 
 **[¿Basta una segunda tarea de ECS para acelerar una API?](casos/contenedores.md)**
 
@@ -42,4 +42,4 @@ El ejercicio en memoria distingue un reintento de un trabajo que pertenece a otr
 
 Define un resultado medible, quién puede aprobarlo y qué obligaría a revertir el cambio. Si combinas proyectos, acuerda quién administra la red, los roles de IAM y el estado de Terraform. Revisa la licencia de cada repositorio antes de reutilizarlo.
 
-[Describe tu cambio](PROJECT-BRIEF.es.md) · [Comparar servicios y precios](https://griffin-it-consulting.github.io/services.html?lang=es)
+[Describe tu cambio](PROJECT-BRIEF.es.md) · [Comparar servicios y precios](https://griffin-it-consulting.github.io/?lang=es#services)

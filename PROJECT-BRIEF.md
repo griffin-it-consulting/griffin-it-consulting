@@ -1,8 +1,8 @@
 # Request an AWS review
 
-[Español](PROJECT-BRIEF.es.md) · [Profile](README.md) · [Services and pricing](https://griffin-it-consulting.github.io/services.html)
+[Español](PROJECT-BRIEF.es.md) · [Profile](README.md) · [Services and pricing](https://griffin-it-consulting.github.io/?lang=en#services)
 
-Use the [enquiry form](https://griffin-it-consulting.github.io/contact.html) or copy these three lines into an email to [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com).
+Use the [enquiry form](https://griffin-it-consulting.github.io/?lang=en#contacto) or copy these three lines into an email to [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com).
 
 ```text
 What runs today and what would change?

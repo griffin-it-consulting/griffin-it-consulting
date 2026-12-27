@@ -1,8 +1,8 @@
 # Solicita una revisión de AWS
 
-[English](PROJECT-BRIEF.md) · [Perfil](README.es.md) · [Servicios y precios](https://griffin-it-consulting.github.io/services.html?lang=es)
+[English](PROJECT-BRIEF.md) · [Perfil](README.es.md) · [Servicios y precios](https://griffin-it-consulting.github.io/?lang=es#services)
 
-Usa el [formulario de consulta](https://griffin-it-consulting.github.io/contact.html?lang=es) o copia estas tres preguntas en un correo a [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com).
+Usa el [formulario de consulta](https://griffin-it-consulting.github.io/?lang=es#contacto) o copia estas tres preguntas en un correo a [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com).
 
 ```text
 ¿Qué funciona hoy y qué cambiaría?

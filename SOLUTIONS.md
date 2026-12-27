@@ -8,7 +8,7 @@ Choose the question closest to yours. Each example includes my recommendation, t
 
 **[Can this change pay for itself in six months?](casos/finops.en.md)**
 
-A USD 1,500 investment pays for itself in six months if monthly overhead stays at USD 50. See what happens when that cost doubles. [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops)
+In this example, USD 300 in monthly savings minus USD 50 in operating costs leaves USD 250 a month. That covers the USD 1,500 investment in six months. Try doubling the operating costs. [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops)
 
 **[Would a second ECS task fix a slow API?](casos/contenedores.en.md)**
 
@@ -42,4 +42,4 @@ The in-memory exercise distinguishes a retry from a job that belongs to another 
 
 Agree on one measurable outcome, who can approve it and what would trigger a rollback. If you combine projects, decide who owns the network, IAM roles and Terraform state. Check the license for each repository before reuse.
 
-[Describe your change](PROJECT-BRIEF.md) · [Compare services and pricing](https://griffin-it-consulting.github.io/services.html)
+[Describe your change](PROJECT-BRIEF.md) · [Compare services and pricing](https://griffin-it-consulting.github.io/?lang=en#services)
