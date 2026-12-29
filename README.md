@@ -40,7 +40,7 @@ These are personal projects with fictitious data, not client work.
 | Infrastructure as code | Terraform, simulated tests, plan review | [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/tree/main/terraform) |
 | Containers | ECS Fargate, ECR, Application Load Balancer | [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/tree/main/terraform) |
 | CI and code security | GitHub Actions, Checkov, Trivy, Gitleaks | [DevSecOps workflows](https://github.com/griffin-it-consulting/aws-devsecops-platform/tree/main/.github/workflows) |
-| Cloud security | IAM, KMS, WAF | [DevSecOps infrastructure](https://github.com/griffin-it-consulting/aws-devsecops-platform/tree/main/terraform) |
+| Cloud security | KMS, CloudTrail · IAM, WAF | [Foundation modules](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/tree/main/terraform/modules) · [DevSecOps](https://github.com/griffin-it-consulting/aws-devsecops-platform/tree/main/terraform) |
 | Events and data | Lambda, SQS, DynamoDB | [Alerts pipeline](https://github.com/griffin-it-consulting/aws-cloud-security-platform/tree/main/terraform) |
 | Programming and cost data | Python with automated tests, Athena | [FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops) |
 
