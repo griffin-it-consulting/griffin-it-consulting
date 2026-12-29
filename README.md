@@ -1,73 +1,67 @@
-<a href="https://griffin-it-consulting.github.io/?lang=en"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/griffin-en.png" width="100%" alt="Emanuel G.Michea · Griffin IT Consulting · AWS architecture, security and FinOps"></a>
+<img src="assets/portfolio/banner-en.png" width="100%" alt="Emanuel G. Michea, Cloud Engineer. AWS architecture, security and FinOps">
 
 <div align="center">
 
-[Español](README.es.md) · [Services](https://griffin-it-consulting.github.io/?lang=en#services) · **[Contact](https://griffin-it-consulting.github.io/?lang=en#contacto)** · [LinkedIn](https://www.linkedin.com/in/emanuel-g-michea-b6b202449/)
+[Español](README.es.md) · [Projects](#projects) · [Skills](#skills-and-where-to-check-them) · [Certifications](#certifications) · [LinkedIn](https://www.linkedin.com/in/emanuel-g-michea-b6b202449/) · [Email](mailto:emanuelgm1998@gmail.com)
 
 </div>
 
-I’m an independent AWS consultant in Chile. I review IAM permissions, internet exposure and costs. I help teams prioritize fixes and verify each change.
+I’m a Cloud Engineer in Chile. I build AWS infrastructure with Terraform, Python and GitHub Actions, with a focus on security and cost.
 
-## AWS projects
+I hold the **AWS Certified Developer – Associate** and **CompTIA Security+** certifications. I deployed five of the projects below in my own AWS account, tested them and deleted them the same day. Each one keeps its screenshots, results and known limits.
 
-**5 projects tested in AWS** (1 partial) · **2 local simulations** · 20 of 44 screenshots in the gallery
+## Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.md#architecture"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/foundation.png" width="100%" alt="Architecture · AWS → CloudTrail → S3"></a>
-<p><a href="https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.md#tested-in-aws"><strong>Secure Cloud Foundation</strong></a></p>
-CloudTrail logs reached S3 with KMS encryption and <strong>all four public access blocks</strong> enabled.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.md#architecture"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/finops.png" width="100%" alt="Architecture · S3 → Athena → USD 146"></a>
-<p><a href="https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.md#tested-in-aws"><strong>Intelligent FinOps</strong></a></p>
-Athena and DynamoDB returned <strong>USD 146</strong> on synthetic data. I tested <strong>6 of 7 components</strong> individually in AWS.
-</td>
-</tr>
-<tr>
-<td><a href="https://griffin-it-consulting.github.io/?lang=en#evidence-secure-cloud-foundation">Screenshots</a> · <a href="https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/actions/runs/52077180489">CI</a></td>
-<td><a href="https://griffin-it-consulting.github.io/?lang=en#evidence-intelligent-finops">Screenshots</a> · <a href="https://github.com/griffin-it-consulting/aws-intelligent-finops/actions/runs/52077176388">CI</a></td>
-</tr>
-</table>
+These are personal projects with fictitious data, not client work.
 
-<details>
-<summary><strong>See the other five projects and their evidence</strong></summary>
+### Deployed and tested in AWS
 
-**Tested in AWS**
+| Project | What I verified | Main limit |
+| --- | --- | --- |
+| **[Containers on ECS Fargate](https://github.com/griffin-it-consulting/aws-container-platform)**<br>Terraform · ALB · ECR | Both tasks were healthy and the service answered correctly | HTTPS, autoscaling and load not tested in AWS |
+| **[Container delivery with security gates](https://github.com/griffin-it-consulting/aws-devsecops-platform)**<br>GitHub Actions · WAF · ECS | WAF blocked a simulated malicious request and let the normal one through | Deployed by hand; delivery from GitHub has not run against AWS |
+| **[Security alerts pipeline](https://github.com/griffin-it-consulting/aws-cloud-security-platform)**<br>SQS · Lambda · DynamoDB | All 9 test alerts were stored and none failed | No real Security Hub alerts yet |
+| **[Audited AWS network](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation)**<br>VPC · CloudTrail · KMS | Audit logs reached an encrypted bucket with public access blocked | The traffic alarm has not been triggered |
+| **[Terraform cost review](https://github.com/griffin-it-consulting/aws-intelligent-finops)**<br>Python · Athena · DynamoDB | 6 of 7 components worked, each tested separately | No real bill; it does not prove savings |
 
-- **[DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/README.md#tested-in-aws)** — The application returned 200 for a normal request. AWS WAF blocked a simulated attack with 403. [Screenshots](https://griffin-it-consulting.github.io/?lang=en#evidence-devsecops-platform) · [CI](https://github.com/griffin-it-consulting/aws-devsecops-platform/actions/runs/52077163380)
-- **[Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.md#tested-in-aws)** — Two Fargate tasks passed their health checks. Both `/health` and `/ready` returned 200. [Screenshots](https://griffin-it-consulting.github.io/?lang=en#evidence-container-platform) · [CI](https://github.com/griffin-it-consulting/aws-container-platform/actions/runs/52077167005)
-- **[Cloud Security Platform](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.md#tested-in-aws)** — DynamoDB recorded all 9 test findings. None reached the dead-letter queue. [Screenshots](https://griffin-it-consulting.github.io/?lang=en#evidence-cloud-security-platform) · [CI](https://github.com/griffin-it-consulting/aws-cloud-security-platform/actions/runs/52077171863)
+### Design and local work
 
-**Local simulations and GitHub Actions**
+| Project | What works today | Main limit |
+| --- | --- | --- |
+| **[Multi-tenant serverless design](https://github.com/griffin-it-consulting/aws-serverless-saas-platform)** | A simulator detects repeated jobs and rejects another customer’s job | Never deployed |
+| **[Sales approval workflow](https://github.com/griffin-it-consulting/aws-ai-business-automation)**<br>Python · SQLite | The same inquiry sent twice leaves one simulated message | Uses no AI and no AWS |
 
-- **[Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/README.md#tested-locally)** — The simulator detected a duplicate job and rejected a job from a different tenant. [Screenshots](https://griffin-it-consulting.github.io/?lang=en#evidence-serverless-saas-platform) · [CI](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/actions/runs/52077188265)
-- **[AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.md#tested-locally)** — Two runs against SQLite produced one contact and one simulated delivery after human approval. [Screenshots](https://griffin-it-consulting.github.io/?lang=en#evidence-ai-business-automation) · [CI](https://github.com/griffin-it-consulting/aws-ai-business-automation/actions/runs/52077184621)
+**Short on time?** Start with [Containers](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.md#tested-in-aws) for infrastructure or [Security alerts](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.md#tested-in-aws) for security. The [gallery](https://griffin-it-consulting.github.io/?lang=en#projects) has the screenshots.
 
-</details>
+## Skills and where to check them
 
-[Run all seven examples](SOLUTIONS.md) · [Portfolio](https://griffin-it-consulting.github.io/?lang=en#projects)
+| Area | Tools | See it in |
+| --- | --- | --- |
+| Infrastructure as code | Terraform, simulated tests, plan review | [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/tree/main/terraform) |
+| Containers | ECS Fargate, ECR, Application Load Balancer | [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/tree/main/terraform) |
+| CI and code security | GitHub Actions, Checkov, Trivy, Gitleaks | [DevSecOps workflows](https://github.com/griffin-it-consulting/aws-devsecops-platform/tree/main/.github/workflows) |
+| Cloud security | IAM, KMS, WAF | [DevSecOps infrastructure](https://github.com/griffin-it-consulting/aws-devsecops-platform/tree/main/terraform) |
+| Events and data | Lambda, SQS, DynamoDB | [Alerts pipeline](https://github.com/griffin-it-consulting/aws-cloud-security-platform/tree/main/terraform) |
+| Programming and cost data | Python with automated tests, Athena | [FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops) |
 
-## Sample AWS review
+## How I work
 
-**Does an API need a third ECS task all day?** In this example, an extra task costs **USD 6 a month** for four peak hours a day versus USD 36 around the clock. Before rollout, I’d verify that p95 latency stays below 300 ms and the error rate doesn’t rise.
+- **I keep the evidence.** Every AWS test has a record of what was tested and what was not.
+- **I show the failures.** The alerts pipeline [failed on its first deployment](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/VALIDATION.md#aws-test--2026-12-26). The causes and fixes are documented.
+- **I explain the decisions.** The [seven exercises](SOLUTIONS.md) show the reasoning behind each project, and you can run them without an AWS account.
 
-[Report](https://griffin-it-consulting.github.io/assets/reports/review-en.html) · [PDF](https://griffin-it-consulting.github.io/assets/reports/review-en.pdf) · [Project brief](PROJECT-BRIEF.md) · [Email](mailto:emanuelgm1998@gmail.com)
-
-## Credentials
+## Certifications
 
 <p>
-<a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" alt="" height="30" align="middle">&nbsp; AWS Certified Developer – Associate</a><br>
-<a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" alt="" height="30" align="middle">&nbsp; CompTIA Security+ ce</a><br>
-<a href="https://www.credly.com/badges/f972389d-ac86-4ac6-8838-763461348dc6"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/amd-rocm-associate.png" alt="" height="30" align="middle">&nbsp; AMD ROCm Certified Associate</a>
+<a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="assets/certifications/aws-developer-associate.png" alt="" height="30" align="middle">&nbsp; AWS Certified Developer – Associate</a><br>
+<a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="assets/certifications/comptia-security-plus.png" alt="" height="30" align="middle">&nbsp; CompTIA Security+ ce</a><br>
+<a href="https://www.credly.com/badges/f972389d-ac86-4ac6-8838-763461348dc6"><img src="assets/certifications/amd-rocm-associate.png" alt="" height="30" align="middle">&nbsp; AMD ROCm Certified Associate</a>
 </p>
 
-<p>
-<a href="https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/credly.png" alt="Credly by Pearson" height="17" align="middle"></a>
-</p>
+Each link opens the credential on Credly.
 
-**Higher Technical Degree in Cloud Administration**<br>
-Instituto Profesional Providencia · Chile · Graduated with distinction
+**Education:** Higher Technical Degree in Cloud Administration, Instituto Profesional Providencia (Chile). Graduated with distinction.
 
-<a href="https://www.cnachile.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/cna-advanced-badge-hd.png" height="32" alt="CNA Chile · Four-year advanced accreditation for IPP through December 17, 2029" align="middle"></a> &nbsp; <a href="https://ipp.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-great-place-to-work-2025-2026.png" height="36" alt="Instituto Profesional Providencia · Great Place to Work Chile, Sep 2025 – Sep 2026" align="middle"></a>
+## Contact
+
+Hiring for a Cloud or AWS role? Write to me on [LinkedIn](https://www.linkedin.com/in/emanuel-g-michea-b6b202449/) or by [email](mailto:emanuelgm1998@gmail.com).
