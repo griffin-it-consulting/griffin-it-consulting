@@ -1,6 +1,6 @@
 # Can this change pay for itself in six months?
 
-[Español](finops.md) · [All examples](../SOLUTIONS.md) · [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops)
+**English** · [Español](finops.md) · [All examples](../SOLUTIONS.md) · [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops)
 
 **Only if the new operating costs stay at or below USD 50 a month.** In this example, compute drops from USD 1,000 to USD 700 a month. The team spends USD 1,000 on implementation and USD 500 on acquisition upfront.
 

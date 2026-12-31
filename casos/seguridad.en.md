@@ -1,6 +1,6 @@
 # Why does a HIGH finding score 90 out of 100?
 
-[Español](seguridad.md) · [All examples](../SOLUTIONS.md) · [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform)
+**English** · [Español](seguridad.md) · [All examples](../SOLUTIONS.md) · [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform)
 
 **The local model uses the high end of a range to prioritize review.** With only severity known, the same finding could score anywhere from 30 to 90. I’d verify exposure first because it carries the largest unknown weight in this example.
 

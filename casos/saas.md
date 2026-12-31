@@ -1,6 +1,6 @@
 # ¿Qué ocurre si el mismo trabajo llega dos veces?
 
-[English](saas.en.md) · [Todos los ejemplos](../SOLUTIONS.es.md) · [Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/README.es.md)
+[English](saas.en.md) · **Español** · [Todos los ejemplos](../SOLUTIONS.es.md) · [Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform/blob/main/README.es.md)
 
 **Comprobaría a quién pertenece el trabajo antes de descartar un evento repetido.** Este diseño SaaS compara el evento con el registro del trabajo. Dos clientes pueden usar el mismo identificador de evento, así que el ejemplo combina ese dato con el identificador del cliente.
 

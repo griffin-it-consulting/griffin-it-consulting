@@ -1,6 +1,6 @@
 # Seven AWS decisions you can test locally
 
-[Español](SOLUTIONS.es.md) · [Profile](README.md) · [Project brief](PROJECT-BRIEF.md)
+**English** · [Español](SOLUTIONS.es.md) · [Profile](README.md) · [Project brief](PROJECT-BRIEF.md)
 
 Choose the question closest to yours. Each example includes my recommendation, the reasoning behind it and a command to check the result. The examples use synthetic data and run without AWS credentials.
 

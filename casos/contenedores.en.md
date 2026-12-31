@@ -1,6 +1,6 @@
 # Would a second ECS task fix a slow API?
 
-[Español](contenedores.md) · [All examples](../SOLUTIONS.md) · [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform)
+**English** · [Español](contenedores.md) · [All examples](../SOLUTIONS.md) · [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform)
 
 **I’d run a load test before doubling capacity.** The example configuration tells us what ECS reserves. To find out whether requests finish faster, we need to measure response times under the same load.
 

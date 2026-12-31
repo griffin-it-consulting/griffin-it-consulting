@@ -1,6 +1,6 @@
 # ¿Qué pasa si el contacto retira su consentimiento tras la aprobación?
 
-[English](automatizacion.en.md) · [Todos los ejemplos](../SOLUTIONS.es.md) · [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md)
+[English](automatizacion.en.md) · **Español** · [Todos los ejemplos](../SOLUTIONS.es.md) · [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation/blob/main/README.es.md)
 
 **El envío debe detenerse.** Una persona del equipo comercial prepara una respuesta con una plantilla. Otra la aprueba y luego el contacto retira su consentimiento. El ejemplo vuelve a comprobarlo justo antes de la entrega.
 

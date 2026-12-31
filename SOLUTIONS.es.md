@@ -1,6 +1,6 @@
 # Siete decisiones de arquitectura en AWS
 
-[English](SOLUTIONS.md) · [Perfil](README.es.md) · [Ficha de proyecto](PROJECT-BRIEF.es.md)
+[English](SOLUTIONS.md) · **Español** · [Perfil](README.es.md) · [Ficha de proyecto](PROJECT-BRIEF.es.md)
 
 Elige la pregunta más cercana a tu caso. Cada ejemplo incluye mi recomendación, el razonamiento y una prueba para comprobar el resultado. Los ejemplos usan datos ficticios y se ejecutan sin credenciales de AWS.
 

@@ -1,6 +1,6 @@
 # Should a routine Terraform change replace a VPC?
 
-[Español](infraestructura.md) · [All examples](../SOLUTIONS.md) · [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation)
+**English** · [Español](infraestructura.md) · [All examples](../SOLUTIONS.md) · [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation)
 
 **I’d pause the rollout and review why the VPC needs to be replaced.** In this project, even a plan that creates the replacement first also schedules a deletion. The routine deployment check rejects it.
 

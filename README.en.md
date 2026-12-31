@@ -1,8 +1,10 @@
-<a href="https://griffin-it-consulting.github.io/?lang=en"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/griffin-en.png" width="100%" alt="Emanuel G.Michea · Griffin IT Consulting · AWS architecture, security and FinOps"></a>
+<a href="https://griffin-it-consulting.github.io/?lang=en"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/griffin-en.png" width="100%" alt="Emanuel G. Michea · Griffin IT Consulting · AWS architecture, security and FinOps"></a>
 
 <div align="center">
 
-[Español](README.es.md) · [Services](https://griffin-it-consulting.github.io/?lang=en#services) · **[Contact](https://griffin-it-consulting.github.io/?lang=en#contacto)** · [LinkedIn](https://www.linkedin.com/in/emanuel-g-michea-b6b202449/)
+**English** · [Español](README.es.md)
+
+[Services](https://griffin-it-consulting.github.io/?lang=en#services) · **[Contact](https://griffin-it-consulting.github.io/?lang=en#contacto)** · [LinkedIn](https://www.linkedin.com/in/emanuel-g-michea-b6b202449/)
 
 </div>
 
@@ -10,7 +12,7 @@ I’m an independent AWS consultant in Chile. I review IAM permissions, internet
 
 ## AWS projects
 
-**5 projects tested in AWS** (1 partial) · **2 local simulations** · 20 of 44 screenshots in the gallery
+**5 projects tested in AWS** (1 partial) · **2 local simulations** · [42 screenshots](https://griffin-it-consulting.github.io/?lang=en#evidence)
 
 <table>
 <tr>
@@ -57,15 +59,25 @@ Athena and DynamoDB returned <strong>USD 146</strong> on synthetic data. I teste
 
 ## Credentials
 
-<p>
-<a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" alt="" height="30" align="middle">&nbsp; AWS Certified Developer – Associate</a><br>
-<a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" alt="" height="30" align="middle">&nbsp; CompTIA Security+ ce</a><br>
-<a href="https://www.credly.com/badges/f972389d-ac86-4ac6-8838-763461348dc6"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/amd-rocm-associate.png" alt="" height="30" align="middle">&nbsp; AMD ROCm Certified Associate</a>
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center" valign="top" width="215">
+      <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" width="54" height="54" alt=""><br><sub>AWS Certified<br>Developer Associate</sub></a>
+    </td>
+    <td align="center" valign="top" width="215">
+      <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" width="54" height="54" alt=""><br><sub>CompTIA<br>Security+ ce</sub></a>
+    </td>
+    <td align="center" valign="top" width="215">
+      <a href="https://www.credly.com/badges/f972389d-ac86-4ac6-8838-763461348dc6"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/amd-rocm-associate.png" width="54" height="54" alt=""><br><sub>AMD ROCm<br>Certified Associate</sub></a>
+    </td>
+  </tr>
+</table>
 
 <p>
-<a href="https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/credly.png" alt="Credly by Pearson" height="17" align="middle"></a>
+<a href="https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/credly.png" alt="Credly by Pearson" height="20" align="middle"></a>
 </p>
+</div>
 
 **Higher Technical Degree in Cloud Administration**<br>
 Instituto Profesional Providencia · Chile · Graduated with distinction

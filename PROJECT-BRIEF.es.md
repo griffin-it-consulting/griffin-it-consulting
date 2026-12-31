@@ -1,6 +1,6 @@
 # Solicita una revisión de AWS
 
-[English](PROJECT-BRIEF.md) · [Perfil](README.es.md) · [Servicios y precios](https://griffin-it-consulting.github.io/?lang=es#services)
+[English](PROJECT-BRIEF.md) · **Español** · [Perfil](README.es.md) · [Servicios y precios](https://griffin-it-consulting.github.io/?lang=es#services)
 
 Usa el [formulario de consulta](https://griffin-it-consulting.github.io/?lang=es#contacto) o copia estas tres preguntas en un correo a [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com).
 

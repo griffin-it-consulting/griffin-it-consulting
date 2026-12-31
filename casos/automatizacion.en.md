@@ -1,6 +1,6 @@
 # What if a contact withdraws consent after approval?
 
-[Español](automatizacion.md) · [All examples](../SOLUTIONS.md) · [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation)
+**English** · [Español](automatizacion.md) · [All examples](../SOLUTIONS.md) · [AI Business Automation](https://github.com/griffin-it-consulting/aws-ai-business-automation)
 
 **Stop the message before delivery.** A sales representative drafts a reply from a template. A second person approves it. The contact then withdraws consent. The example checks consent again at delivery time.
 

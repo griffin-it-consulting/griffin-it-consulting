@@ -1,6 +1,6 @@
 # ¿Debe un cambio rutinario de Terraform reemplazar una VPC?
 
-[English](infraestructura.en.md) · [Todos los ejemplos](../SOLUTIONS.es.md) · [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.es.md)
+[English](infraestructura.en.md) · **Español** · [Todos los ejemplos](../SOLUTIONS.es.md) · [Secure Cloud Foundation](https://github.com/griffin-it-consulting/aws-secure-cloud-foundation/blob/main/README.es.md)
 
 **Pausaría el despliegue para revisar por qué hay que reemplazar la VPC.** Aunque Terraform cree primero el recurso nuevo, el plan incluye eliminar el anterior. El control de este proyecto detiene esa operación en un despliegue rutinario.
 

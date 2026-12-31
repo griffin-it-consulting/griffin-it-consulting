@@ -1,6 +1,6 @@
 # ¿Basta una segunda tarea de ECS para acelerar una API?
 
-[English](contenedores.en.md) · [Todos los ejemplos](../SOLUTIONS.es.md) · [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md)
+[English](contenedores.en.md) · **Español** · [Todos los ejemplos](../SOLUTIONS.es.md) · [Container Platform](https://github.com/griffin-it-consulting/aws-container-platform/blob/main/README.es.md)
 
 **Primero haría una prueba de carga.** La configuración de ejemplo indica cuántos recursos reserva ECS. Para saber si las solicitudes terminan antes, hay que medir los tiempos de respuesta con la misma carga.
 

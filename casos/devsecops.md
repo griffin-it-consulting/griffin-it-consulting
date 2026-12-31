@@ -1,6 +1,6 @@
 # ¿Puede otra persona reproducir esta versión?
 
-[English](devsecops.en.md) · [Todos los ejemplos](../SOLUTIONS.es.md) · [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/README.es.md)
+[English](devsecops.en.md) · **Español** · [Todos los ejemplos](../SOLUTIONS.es.md) · [DevSecOps Platform](https://github.com/griffin-it-consulting/aws-devsecops-platform/blob/main/README.es.md)
 
 **Empezaría por generar dos paquetes desde el mismo código.** La prueba local crea dos archivos ZIP y los compara. La segunda verifica qué pasa cuando la huella del archivo difiere de la esperada.
 

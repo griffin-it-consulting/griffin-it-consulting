@@ -1,6 +1,6 @@
 # What happens when the same job arrives twice?
 
-[Español](saas.md) · [All examples](../SOLUTIONS.md) · [Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform)
+**English** · [Español](saas.md) · [All examples](../SOLUTIONS.md) · [Serverless SaaS](https://github.com/griffin-it-consulting/aws-serverless-saas-platform)
 
 **Check ownership before treating a repeated event as a duplicate.** This SaaS design compares a sample event with a job record. The same event identifier can be valid for two different tenants, so the exercise tracks both identifiers together.
 

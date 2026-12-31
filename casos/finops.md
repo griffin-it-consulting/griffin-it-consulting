@@ -1,6 +1,6 @@
 # ¿Se recupera la inversión en seis meses?
 
-[English](finops.en.md) · [Todos los ejemplos](../SOLUTIONS.es.md) · [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md)
+[English](finops.en.md) · **Español** · [Todos los ejemplos](../SOLUTIONS.es.md) · [Intelligent FinOps](https://github.com/griffin-it-consulting/aws-intelligent-finops/blob/main/README.es.md)
 
 **Sí, si el gasto operativo adicional no supera los USD 50 mensuales.** En este ejemplo, el gasto en cómputo baja de USD 1.000 a USD 700 al mes. El equipo invierte USD 1.000 en implementación y USD 500 en adquisición.
 

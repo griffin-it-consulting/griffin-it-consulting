@@ -1,6 +1,6 @@
 # ¿Por qué un hallazgo HIGH recibe 90 puntos de 100?
 
-[English](seguridad.en.md) · [Todos los ejemplos](../SOLUTIONS.es.md) · [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.es.md)
+[English](seguridad.en.md) · **Español** · [Todos los ejemplos](../SOLUTIONS.es.md) · [Cloud Security & CSPM](https://github.com/griffin-it-consulting/aws-cloud-security-platform/blob/main/README.es.md)
 
 **El modelo local usa el extremo superior del intervalo para ordenar la revisión.** Si solo conocemos la severidad, el hallazgo puede recibir entre 30 y 90 puntos. Primero verificaría la exposición porque es el dato desconocido con más peso en este ejemplo.
 
