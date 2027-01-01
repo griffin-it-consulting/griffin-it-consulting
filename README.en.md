@@ -4,7 +4,7 @@
 
 **English** · [Español](README.es.md)
 
-[Services](https://griffin-it-consulting.github.io/?lang=en#services) · **[Contact](https://griffin-it-consulting.github.io/?lang=en#contacto)** · [LinkedIn](https://www.linkedin.com/in/emanuel-g-michea-b6b202449/)
+[Services](https://griffin-it-consulting.github.io/?lang=en#services)
 
 </div>
 
@@ -55,7 +55,7 @@ Athena and DynamoDB returned <strong>USD 146</strong> on synthetic data. I teste
 
 **Does an API need a third ECS task all day?** In this example, an extra task costs **USD 6 a month** for four peak hours a day versus USD 36 around the clock. Before rollout, I’d verify that p95 latency stays below 300 ms and the error rate doesn’t rise.
 
-[Report](https://griffin-it-consulting.github.io/assets/reports/review-en.html) · [PDF](https://griffin-it-consulting.github.io/assets/reports/review-en.pdf) · [Project brief](PROJECT-BRIEF.md) · [Email](mailto:emanuelgm1998@gmail.com)
+[Report](https://griffin-it-consulting.github.io/assets/reports/review-en.html) · [PDF](https://griffin-it-consulting.github.io/assets/reports/review-en.pdf) · [Project brief](PROJECT-BRIEF.md)
 
 ## Credentials
 
@@ -77,3 +77,13 @@ Athena and DynamoDB returned <strong>USD 146</strong> on synthetic data. I teste
 Instituto Profesional Providencia · Chile · Graduated with distinction
 
 <a href="https://www.cnachile.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/cna-advanced-badge-hd.png" height="32" alt="CNA Chile · Four-year advanced accreditation for IPP through December 17, 2029" align="middle"></a> &nbsp; <a href="https://ipp.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-great-place-to-work-2025-2026.png" height="36" alt="Instituto Profesional Providencia · Great Place to Work Chile, Sep 2025 – Sep 2026" align="middle"></a>
+
+---
+
+<p align="center"><strong>Emanuel G. Michea</strong> &nbsp;·&nbsp; Cloud Engineer</p>
+
+<div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/emanuel-g-michea-b6b202449/) &nbsp;·&nbsp; [Email](mailto:emanuelgm1998@gmail.com) &nbsp;·&nbsp; **[Inquiry form](https://griffin-it-consulting.github.io/?lang=en#contacto)**
+
+</div>

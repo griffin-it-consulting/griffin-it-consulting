@@ -4,7 +4,7 @@
 
 [English](README.md) · **Español**
 
-[Servicios](https://griffin-it-consulting.github.io/?lang=es#services) · **[Contacto](https://griffin-it-consulting.github.io/?lang=es#contacto)** · [LinkedIn](https://www.linkedin.com/in/emanuel-g-michea-b6b202449/)
+[Servicios](https://griffin-it-consulting.github.io/?lang=es#services)
 
 </div>
 
@@ -55,7 +55,7 @@ Athena y DynamoDB coincidieron en <strong>USD 146</strong> con datos ficticios. 
 
 **¿Hace falta una tercera tarea de ECS todo el día?** En este ejemplo, activarla solo en las cuatro horas punta cuesta **USD 6 al mes** frente a USD 36 si opera todo el día. Antes de desplegar, verificaría que la latencia p95 se mantenga por debajo de 300 ms y que la tasa de errores no aumente.
 
-[Informe](https://griffin-it-consulting.github.io/assets/reports/review-es.html) · [PDF](https://griffin-it-consulting.github.io/assets/reports/review-es.pdf) · [Ficha](PROJECT-BRIEF.es.md) · [Correo](mailto:emanuelgm1998@gmail.com)
+[Informe](https://griffin-it-consulting.github.io/assets/reports/review-es.html) · [PDF](https://griffin-it-consulting.github.io/assets/reports/review-es.pdf) · [Ficha](PROJECT-BRIEF.es.md)
 
 ## Credenciales
 
@@ -77,3 +77,13 @@ Athena y DynamoDB coincidieron en <strong>USD 146</strong> con datos ficticios. 
 Instituto Profesional Providencia · Chile · Titulado con distinción
 
 <a href="https://www.cnachile.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/cna-advanced-badge-hd.png" height="32" alt="CNA Chile · IPP acreditado en nivel avanzado por cuatro años hasta el 17 de diciembre de 2029" align="middle"></a> &nbsp; <a href="https://ipp.cl/"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/institution/ipp-great-place-to-work-2025-2026.png" height="36" alt="Instituto Profesional Providencia · Great Place to Work Chile, sept. 2025 – sept. 2026" align="middle"></a>
+
+---
+
+<p align="center"><strong>Emanuel G. Michea</strong> &nbsp;·&nbsp; Ingeniero de nube</p>
+
+<div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/emanuel-g-michea-b6b202449/) &nbsp;·&nbsp; [Correo](mailto:emanuelgm1998@gmail.com) &nbsp;·&nbsp; **[Formulario](https://griffin-it-consulting.github.io/?lang=es#contacto)**
+
+</div>
