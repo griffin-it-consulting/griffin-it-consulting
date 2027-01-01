@@ -59,7 +59,6 @@ Athena y DynamoDB coincidieron en <strong>USD 146</strong> con datos ficticios. 
 
 ## Credenciales
 
-<div align="center">
 <p>
   <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543" title="AWS Certified Developer – Associate"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" width="32" align="absmiddle" alt="AWS Certified Developer – Associate"></a>
   &nbsp;
@@ -71,7 +70,6 @@ Athena y DynamoDB coincidieron en <strong>USD 146</strong> con datos ficticios. 
   &nbsp;
   <a href="https://www.credly.com/users/emanuel-gonzalez-michea/badges/credly" title="Credly by Pearson"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/portfolio/credly.png" height="16" align="absmiddle" alt="Credly by Pearson"></a>
 </p>
-</div>
 
 **Técnico de Nivel Superior en Administración en la Nube**<br>
 Instituto Profesional Providencia · Chile · Titulado con distinción
