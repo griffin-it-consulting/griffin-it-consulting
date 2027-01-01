@@ -62,14 +62,14 @@ Athena y DynamoDB coincidieron en <strong>USD 146</strong> con datos ficticios. 
 <div align="center">
 <table>
   <tr>
-    <td align="center" valign="top" width="215">
-      <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" width="54" height="54" alt=""><br><sub>AWS Certified<br>Developer Associate</sub></a>
+    <td align="center" valign="top" width="180">
+      <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/aws-developer-associate.png" width="44" height="44" alt=""><br><sub>AWS Certified<br>Developer Associate</sub></a>
     </td>
-    <td align="center" valign="top" width="215">
-      <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" width="54" height="54" alt=""><br><sub>CompTIA<br>Security+ ce</sub></a>
+    <td align="center" valign="top" width="180">
+      <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/comptia-security-plus.png" width="44" height="44" alt=""><br><sub>CompTIA<br>Security+ ce</sub></a>
     </td>
-    <td align="center" valign="top" width="215">
-      <a href="https://www.credly.com/badges/f972389d-ac86-4ac6-8838-763461348dc6"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/amd-rocm-associate.png" width="54" height="54" alt=""><br><sub>AMD ROCm<br>Certified Associate</sub></a>
+    <td align="center" valign="top" width="180">
+      <a href="https://www.credly.com/badges/f972389d-ac86-4ac6-8838-763461348dc6"><img src="https://raw.githubusercontent.com/griffin-it-consulting/griffin-it-consulting/main/assets/certifications/amd-rocm-associate.png" width="44" height="44" alt=""><br><sub>AMD ROCm<br>Certified Associate</sub></a>
     </td>
   </tr>
 </table>
